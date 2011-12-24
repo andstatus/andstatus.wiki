@@ -1,0 +1,2 @@
+Forked from AndTweet application: recreated in order to ease community development.  http://andstatus.org project domain registered.
+(Change Log to be written)
