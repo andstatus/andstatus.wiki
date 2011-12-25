@@ -1,0 +1,77 @@
+=Instructions for AndStatus project developers=
+TODO: Adapt for AndStatusand fix markup errors.
+
+Feel free to ask any questions in the (maybe here: [http://groups.google.com/group/andstatus AndStatus Google Group])!
+==Contribute to the AndStatus Project==
+Have you been thinking about coding your own features for AndStatus and want to know how best to proceed?
+
+With a few easy steps you can start developing AndStatus features:
+
+===1. [[http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr|Install Eclipse]]===
+* Some general installation...
+* Integrate Project issues published at [http://code.google.com/p/andtweet/issues/list] with Eclipse Mylin Plugin using Google code connector. 
+Update site for Google code connector for Eclipse Mylin plugin:
+{{{
+http://knittig.de/googlecode-mylyn-connector/update/
+}}}
+Install the !MercurialEclipse (was: !HgEclipse) plugin for Eclipse using the following update site:
+{{{
+http://cbes.javaforge.com/update
+}}}
+===2. [[http://developer.android.com/sdk/index.html|Download Android SDK]]=== 
+===3. [[http://developer.android.com/sdk/installing.html|Install Android SDK]]===
+* To Configure Eclipse's "Java Code Formatter" to use Android coding rules,
+*# Download the formatting file from [[http://geobeagle.googlecode.com/files/android-formatting.xml here]]
+*# Then go to 'Preferences > Java > Code Style > Formatter > Import...' and navigate to the file you just downloaded.
+* To Configure Eclipse to organize imports according to Android rules,
+*# Download the importorder file from [[http://geobeagle.googlecode.com/files/android.importorder here]]
+*# Navigate to 'Preferences > Java > Code Style > Organize Imports > Import ...' and navigate to the file you just downloaded
+===4. [http://code.google.com/p/andtweet/source/checkout Check out the source]===
+
+Clone AndStatus _GIT_ repository with this command:
+{{{
+  ... 
+}}}
+To understand how GitHub works please read ...
+
+===5. Configure your copy of the AntStatus project for OAuth===
+5.1. Register your "AndStatus-yoursuffix" application
+Please see the screenshot below for the  settings of your application:
+
+http://andtweet.googlecode.com/hg/res-src/AndTweet-yvolk_settings.png 
+
+5.2. Insert your application's private keys to the project:
+See "[.../src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
+==Debugging==
+===Turning debugging info on and off===
+To turn debugging *on* you should:
+* Start shell on your PC, connected to the device 
+{{{
+sdk/tools/adb -d shell
+}}}
+(to start a shell for emulator replace -d with -e in the example above)
+or install e.g. "Better Terminal Emulator Magic" on your device and launch it
+* Run the command:
+{{{
+setprop log.tag.AndStatus VERBOSE
+}}}
+* Optionally Check debug level:
+{{{
+getprop log.tag.AndStatus
+}}}
+To turn debugging *off* (only ERROR level messages will be logged):
+* Same as above, the command is: setprop log.tag.AndStatus ERROR
+
+===Restarting your device===
+* Start shell:
+{{{
+android-sdk-windows\tools>adb -d shell
+}}}
+* Stop device:
+{{{
+stop
+}}}
+* Start device:
+{{{
+start
+}}}
