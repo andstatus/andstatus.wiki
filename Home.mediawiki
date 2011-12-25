@@ -1,0 +1,12 @@
+AndStatus is a light-weight open Twitter alternative for Android. It allows you to read tweets, send Status updates, create Favorites etc. even when you are offline. 
+
+AndStatus is a fork of AndTweet project. The new project was created specifically as a community initiative, not associated with any person, commercial entity and not tied to Twitter only.
+
+AndStatus is an open project:
+* Open for user's ideas. Please share your ideas with community and vote for implementation of the best ideas at the forum (to be created... maybe we may use Google Groups...).
+* Open Source, open for contributing developers. If you're a developer, AndStaus project will allow you to implement easily your unique Twitter client features, because you can build on the working code. Please read the [[developerfaq|Developer FAQ]] page for more info.
+* Multilingual, translated into 3 languages already (English, German, [[http://yurivolkov.com/Android/AndTweet/index_ru.html|Russian]]). New translations are welcomed!
+
+See [[changelog| Change Log]] for the history of changes.
+
+See the ScreenShots to help you convince yourself that it's really worth to be installed on your Android device.
