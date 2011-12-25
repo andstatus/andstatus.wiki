@@ -1,5 +1,5 @@
 =Instructions for AndStatus project developers=
-TODO: Adapt for AndStatusand fix markup errors.
+TODO: Adapt for AndStatus and fix [http://en.wikipedia.org/wiki/Help:Wiki_markup Wiki markup] errors.
 
 Feel free to ask any questions in the (maybe here: [http://groups.google.com/group/andstatus AndStatus Google Group])!
 ==Contribute to the AndStatus Project==
@@ -7,24 +7,24 @@ Have you been thinking about coding your own features for AndStatus and want to 
 
 With a few easy steps you can start developing AndStatus features:
 
-===1. [[http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr|Install Eclipse]]===
+===1. [http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr Install Eclipse]===
 * Some general installation...
-* Integrate Project issues published at [http://code.google.com/p/andtweet/issues/list] with Eclipse Mylin Plugin using Google code connector. 
-Update site for Google code connector for Eclipse Mylin plugin:
+* Integrate Project issues published at ... with Eclipse Mylin Plugin using ... . 
+Update site for .. for Eclipse Mylin plugin:
 {{{
-http://knittig.de/googlecode-mylyn-connector/update/
+http:// ...
 }}}
-Install the !MercurialEclipse (was: !HgEclipse) plugin for Eclipse using the following update site:
+Install the EGit ... plugin for Eclipse using the following update site:
 {{{
-http://cbes.javaforge.com/update
+http:// ...
 }}}
-===2. [[http://developer.android.com/sdk/index.html|Download Android SDK]]=== 
-===3. [[http://developer.android.com/sdk/installing.html|Install Android SDK]]===
+===2. [http://developer.android.com/sdk/index.html Download Android SDK]=== 
+===3. [http://developer.android.com/sdk/installing.html Install Android SDK]===
 * To Configure Eclipse's "Java Code Formatter" to use Android coding rules,
-*# Download the formatting file from [[http://geobeagle.googlecode.com/files/android-formatting.xml here]]
+*# Download the formatting file from [http://geobeagle.googlecode.com/files/android-formatting.xml here]
 *# Then go to 'Preferences > Java > Code Style > Formatter > Import...' and navigate to the file you just downloaded.
 * To Configure Eclipse to organize imports according to Android rules,
-*# Download the importorder file from [[http://geobeagle.googlecode.com/files/android.importorder here]]
+*# Download the importorder file from [http://geobeagle.googlecode.com/files/android.importorder here]
 *# Navigate to 'Preferences > Java > Code Style > Organize Imports > Import ...' and navigate to the file you just downloaded
 ===4. [http://code.google.com/p/andtweet/source/checkout Check out the source]===
 
@@ -38,10 +38,10 @@ To understand how GitHub works please read ...
 5.1. Register your "AndStatus-yoursuffix" application
 Please see the screenshot below for the  settings of your application:
 
-http://andtweet.googlecode.com/hg/res-src/AndTweet-yvolk_settings.png 
+[https://github.com/andstatus/andstatus/blob/master/res-src/AndStatus-yvolk_settings.png Screenshot of the sample AndStatus-yvolk Twitter application]
 
 5.2. Insert your application's private keys to the project:
-See "[.../src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
+See "[https://github.com/andstatus/andstatus/blob/master/src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
 ==Debugging==
 ===Turning debugging info on and off===
 To turn debugging *on* you should:
