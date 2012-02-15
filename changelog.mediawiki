@@ -1,5 +1,8 @@
 List of changes in Android Market versions of AndStatus
 
+= February 2012. Version 1.3.1 =
+# Added "Use External Storage" option. When a User changes this option, System moves database file to External storage  and back when this option is set to use Internal storage.
+
 = January 2012. Version 1.2.5 =
 # Deprecated "Statuses/friends_timeline" API changed to "statuses/home_timeline". "Friends" menu item replaced with "Home" to reflect this change. 
 
