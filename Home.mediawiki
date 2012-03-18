@@ -10,3 +10,5 @@ AndStatus is an open project:
 See [[changelog| Change Log]] for the history of changes.
 
 See the ScreenShots to help you convince yourself that it's really worth to be installed on your Android device.
+
+See also [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] (ex. Android Market)
