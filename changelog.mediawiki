@@ -1,9 +1,13 @@
 List of changes in Android Market versions of AndStatus
 
-= March 2012. Version 1.4.0. "Native" Retweet =
+= March 2012. Version 1.4.1. "Native" Retweet and moving to Android 2.2 =
 # "Native" Retweet implemented. Tweets retweeted in AndStatus  are shown as "Retweeted" in twitter.com also.
 # Home timeline shows authors of Retweets, not users who retweeted them.
-
+# Underlying Data model has been totally redesigned in order to be able to accommodate upcoming enhancements:
+## Multiple user Accounts.
+## Multiple Instant messaging systems (twitter.com, identi.ca etc.).
+## References between messages (tweets, dents, statuses…), Users and Accounts.
+Unfortunately advanced SQL queries used in the code are not supported by the [http://stackoverflow.com/questions/2421189/version-of-sqlite-used-in-android SQLite engine built-in Android] prior to v.2.2 (API 8). This means that this updated application works only on Android v.2.2 and above.
 = February 2012. Version 1.3.1. "Use External Storage" option =
 # Added "Use External Storage" option. When a User changes this option, System moves database file to External storage  and back when this option is set to use Internal storage.
 
