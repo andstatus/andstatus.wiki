@@ -7,8 +7,7 @@ AndStatus is an open project:
 * Open Source, open for contributing developers. If you're a developer, AndStaus project will allow you to implement easily your unique Twitter client features, because you can build on the working code. Please read the [[developerfaq|Developer FAQ]] page for more info.
 * Multilingual, translated into 3 languages already (English, German, [http://yurivolkov.com/Android/AndStatus/index_ru.html Russian]). New translations are welcomed!
 
-See [[changelog| Change Log]] for the history of changes.
+See [[changelog| Change Log]] for the history of changes. 
+[https://twitter.com/AndStatus1 Follow @AndStatus1] on Twitter.
 
-See the ScreenShots to help you convince yourself that it's really worth to be installed on your Android device.
-
-See also [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] (ex. Android Market)
+See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
