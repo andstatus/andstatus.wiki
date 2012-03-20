@@ -11,3 +11,5 @@ See [[changelog| Change Log]] for the history of changes.
 [https://twitter.com/AndStatus1 Follow @AndStatus1] on Twitter.
 
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
+
+Download AndStatus [https://github.com/andstatus/andstatus/downloads from GitHub] or from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play].
