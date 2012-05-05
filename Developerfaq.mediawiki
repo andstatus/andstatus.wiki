@@ -11,13 +11,9 @@ With a few easy steps you can start developing AndStatus features:
 * Some general installation...
 * Integrate Project issues published at ... with Eclipse Mylin Plugin using ... . 
 Update site for .. for Eclipse Mylin plugin:
-{{{
 http:// ...
-}}}
 Install the EGit ... plugin for Eclipse using the following update site:
-{{{
 http:// ...
-}}}
 ===2. [http://developer.android.com/sdk/index.html Download Android SDK]=== 
 ===3. [http://developer.android.com/sdk/installing.html Install Android SDK]===
 * To Configure Eclipse's "Java Code Formatter" to use Android coding rules,
@@ -29,49 +25,36 @@ http:// ...
 ===4. [http://code.google.com/p/andtweet/source/checkout Check out the source]===
 
 Clone AndStatus _GIT_ repository with this command:
-{{{
   ... 
-}}}
 To understand how GitHub works please read ...
 
 ===5. Configure your copy of the AntStatus project for OAuth===
-5.1. Register your "AndStatus-yoursuffix" application
+====5.1. Register your "AndStatus-yoursuffix" application====
 Please see the screenshot below for the  settings of your application:
 
 [https://github.com/andstatus/andstatus/blob/master/res-src/AndStatus-yvolk_settings.png Screenshot of the sample AndStatus-yvolk Twitter application]
 
-5.2. Insert your application's private keys to the project:
+====5.2. Insert your application's private keys to the project:====
 See "[https://github.com/andstatus/andstatus/blob/master/src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
+
 ==Debugging==
 ===Turning debugging info on and off===
 To turn debugging *on* you should:
 * Start shell on your PC, connected to the device 
-{{{
 sdk/tools/adb -d shell
-}}}
 (to start a shell for emulator replace -d with -e in the example above)
 or install e.g. "Better Terminal Emulator Magic" on your device and launch it
 * Run the command:
-{{{
 setprop log.tag.AndStatus VERBOSE
-}}}
 * Optionally Check debug level:
-{{{
 getprop log.tag.AndStatus
-}}}
 To turn debugging *off* (only ERROR level messages will be logged):
 * Same as above, the command is: setprop log.tag.AndStatus ERROR
 
 ===Restarting your device===
 * Start shell:
-{{{
 android-sdk-windows\tools>adb -d shell
-}}}
 * Stop device:
-{{{
 stop
-}}}
 * Start device:
-{{{
 start
-}}}
