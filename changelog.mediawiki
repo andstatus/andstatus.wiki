@@ -1,5 +1,11 @@
 List of changes in Android Market versions of AndStatus
 
+= June 2012. Version 1.5. Multiple User accounts support =
+# Multiple User Accounts support implemented. User can easily switch timeline between accounts.
+# Accounts are managed using Android Account Manager (in "Accounts and sync" device settings). This is why new permissions were added.
+# Fix for "Use External Storage" option for Android v.4.0. This fix forced us to compile package against Android v.4.0 (API 15). However AndStatus still works for Android v.2.2 and higher.
+# Fixed Search and "Loading..." layouts for Android v.4.0.
+
 = March 2012. Version 1.4.2. "Native" Retweet and moving to Android 2.2 =
 # "Native" Retweet implemented. Tweets retweeted in AndStatus  are shown as "Retweeted" in twitter.com also.
 # Home timeline shows authors of Retweets, not users who retweeted them.
