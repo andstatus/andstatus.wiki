@@ -1,5 +1,11 @@
 List of changes in Android Market versions of AndStatus
 
+= July 2012. Version 1.6. Send Direct Message added =
+# Send Direct Message added.
+# Message is counted as new only if it didn't exist in the database yet.
+# While editing tweet, system calculates characters left taking shortened URL's length into account!
+# Too long wake lock fixed.
+
 = June 2012. Version 1.5. Multiple User accounts support =
 # Multiple User Accounts support implemented. User can easily switch timeline between accounts.
 # Accounts are managed using Android Account Manager (in "Accounts and sync" device settings). This is why new permissions were added.
