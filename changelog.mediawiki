@@ -1,10 +1,14 @@
 List of changes in Android Market versions of AndStatus
 
-= July 2012. Version 1.6. Send Direct Message added =
+= August 2012. Version 1.8. identi.ca support added =
+# Identi.ca support added. Currently only basic authentication works (i.e. no OAuth for identi.ca yet).
+
+= July 2012. Versions 1.6 - 1.7. Send Direct Message added =
 # Send Direct Message added.
 # Message is counted as new only if it didn't exist in the database yet.
 # While editing tweet, system calculates characters left taking shortened URL's length into account!
 # Too long "wake lock" fixed. This should considarably decrease energy consumption of the device.
+# Manage Accounts code adapted for Jelly Bean. The app works ok on Android v.2.2 - 4.1 now.
 
 = June 2012. Version 1.5. Multiple User accounts support =
 # Multiple User Accounts support implemented. User can easily switch timeline between accounts.
