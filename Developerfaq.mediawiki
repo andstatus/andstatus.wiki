@@ -40,21 +40,25 @@ See "[https://github.com/andstatus/andstatus/blob/master/src/org/andstatus/app/n
 ==Debugging==
 ===Turning debugging info on and off===
 To turn debugging *on* you should:
-* Start shell on your PC, connected to the device 
-sdk/tools/adb -d shell
-(to start a shell for emulator replace -d with -e in the example above)
-or install e.g. "Better Terminal Emulator Magic" on your device and launch it
-* Run the command:
-setprop log.tag.AndStatus VERBOSE
-* Optionally Check debug level:
-getprop log.tag.AndStatus
+
+Start shell on your PC, connected to the device 
+:<code>sdk/tools/adb -d shell</code>
+:(to start a shell for emulator replace -d with -e in the example above)
+:or install e.g. "Better Terminal Emulator Magic" on your device and launch it
+Run the command:
+:<code>setprop log.tag.AndStatus VERBOSE</code>
+Optionally Check debug level:
+:<code>getprop log.tag.AndStatus</code>
+
 To turn debugging *off* (only ERROR level messages will be logged):
-* Same as above, the command is: setprop log.tag.AndStatus ERROR
+
+Same as above, the command is: <code>setprop log.tag.AndStatus ERROR</code>
+
 
 ===Restarting your device===
 * Start shell:
-android-sdk-windows\tools>adb -d shell
+:<code>android-sdk-windows\tools>adb -d shell</code>
 * Stop device:
-stop
+:<code>stop</code>
 * Start device:
-start
+:<code>start</code>
