@@ -1,5 +1,8 @@
 List of changes in Android Market versions of AndStatus
 
+= August 2012. Version 1.9. Conversation view =
+# Single message (Tweet) view expanded to show full conversation in case the Tweet is a reply to other Tweet. Previous Tweets are being retrieved asynchronously.
+
 = August 2012. Version 1.8. identi.ca support added =
 # Identi.ca support added. Currently only basic authentication works (i.e. no OAuth for identi.ca yet).
 
