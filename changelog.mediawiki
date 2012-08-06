@@ -19,7 +19,7 @@ List of changes in Android Market versions of AndStatus
 # Fix for "Use External Storage" option for Android v.4.0. This fix forced us to compile package against Android v.4.0 (API 15). However AndStatus still works for Android v.2.2 and higher.
 # Fixed Search and "Loading..." layouts for Android v.4.0.
 
-= March 2012. Version 1.4.2. "Native" Retweet and moving to Android 2.2 =
+= March 2012. Version 1.4.2. "Native" Retweets, Advanced Data Model and moving to Android 2.2 =
 # "Native" Retweet implemented. Tweets retweeted in AndStatus  are shown as "Retweeted" in twitter.com also.
 # Home timeline shows authors of Retweets, not users who retweeted them.
 # WRITE_EXTERNAL_STORAGE permission was added to the Manifest. Otherwise "Use External Storage" doesn't work (after compilation for API 8. It worked for API 3 though..).
