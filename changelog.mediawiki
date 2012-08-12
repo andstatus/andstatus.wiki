@@ -1,5 +1,8 @@
 List of changes in Android Market versions of AndStatus
 
+= August 2012. Version 1.10. Share via AndStatus =
+# "Share via AndStatus" added for text data (including Web page sharing). E.g. in a Web browser select "Share" menu item and you will see "AndStatus" in the list of destinations. Choose AndStatus, and the page title and its URL will be inserted into the new tweet.
+
 = August 2012. Version 1.9. Conversation view =
 # Single message (Tweet) view expanded to show full conversation in case the Tweet is a reply to other Tweet. Previous Tweets are being retrieved asynchronously.
 
