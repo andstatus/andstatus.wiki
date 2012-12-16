@@ -1,5 +1,10 @@
 List of changes in Android Market versions of AndStatus
 
+= December 2012. Version 1.11. Combined timeline added. =
+# Combined timeline added. In a case of many accounts it's becoming harder to check for new messages in each account. A "Combined timeline" allows both read all new messages in one stream and search for all messages stored locally in all accounts, even if they were downloaded from different systems. The "Home Combined" timeline shows not only messages from "Home" timelines of all accounts, but also messages, downloaded during other requests: e.g. previous messages of Conversations. You can do all usual operations with messages in the Combined Timeline, including favoriting, replying and reblogging. 
+# Terminology, independent from twitter.com, is used. From now on we will avoid all proprietary terms.
+# Timeline selection moved from a legacy "Options menu" to the top bar.
+
 = August 2012. Version 1.10. Share via AndStatus =
 # "Share via AndStatus" added for text data (including Web page sharing). E.g. in a Web browser select "Share" menu item and you will see "AndStatus" in the list of destinations. Choose AndStatus, and the page title and its URL will be inserted into the new tweet.
 
