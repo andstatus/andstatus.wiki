@@ -8,7 +8,7 @@ AndStatus is an open project:
 * Multilingual, translated into 4 languages already (English, German, [http://yurivolkov.com/Android/AndStatus/index_ru.html Russian], French). New translations are welcomed!
 
 See [[changelog| Change Log]] for the history of changes. 
-[https://twitter.com/AndStatus1 Follow @AndStatus1] on Twitter.
+Follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter or [http://identi.ca/andstatus @AndStatus] on identi.ca.
 
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
 
