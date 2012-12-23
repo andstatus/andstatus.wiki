@@ -12,4 +12,4 @@ Follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter or [http://identi
 
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
 
-Download AndStatus from [http://code.google.com/p/andstatus/downloads/list Google Project Hosting] or from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play].
+Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] or from [http://code.google.com/p/andstatus/downloads/list Google Project Hosting].
