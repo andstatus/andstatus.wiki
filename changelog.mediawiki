@@ -1,4 +1,8 @@
-List of changes in Android Market versions of AndStatus
+List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
+
+= February 2013. Version 1.12. Migration to the Twitter API v.1.1. =
+# Migration to the Twitter API v.1.1. [https://dev.twitter.com/blog/planning-for-api-v1-retirement Twitter plans to start turning off an older API after March 1], so this upgrade will be required very soon. See [ https://github.com/andstatus/andstatus/issues/30 Issue #30].
+# Fixed mentions notification in the Widget.
 
 = December 2012. Version 1.11. Combined timeline added. =
 # Terminology, independent from twitter.com, is used. From now on we will avoid all proprietary terms for non-Twitter accounts. At the same time, in order to comply with Twitter "Developer Display Requirements", we will use alternative (Twitter's proprietary) terms "tweet" and "retweet" in Twitter accounts and messages ("tweets"). See [https://github.com/andstatus/andstatus/issues/15 Issue #15].
