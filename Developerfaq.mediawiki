@@ -1,5 +1,5 @@
 =Instructions for AndStatus project developers=
-TODO: Adapt for AndStatus and fix [http://en.wikipedia.org/wiki/Help:Wiki_markup Wiki markup] errors.
+( TODO: Adapt for AndStatus...)
 
 Feel free to ask any questions in the (maybe here: [http://groups.google.com/group/andstatus AndStatus Google Group])!
 ==Contribute to the AndStatus Project==
@@ -7,13 +7,17 @@ Have you been thinking about coding your own features for AndStatus and want to 
 
 With a few easy steps you can start developing AndStatus features:
 
-===1. [http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr Install Eclipse]===
+===1. Install IDE of choice on your development device  ===
+==== Using Eclipse (on PC) ====
+Install [http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr Eclipse] 
 * Some general installation...
 * Integrate Project issues published at ... with Eclipse Mylin Plugin using ... . 
 Update site for .. for Eclipse Mylin plugin:
 http:// ...
 Install the EGit ... plugin for Eclipse using the following update site:
 http:// ...
+==== Develop on Your Android device! ====
+Yes this is possible now, build process is automated. Read more at [[Building-the-Android-application-using-Bash-script|Building the Android application using Bash script]].
 ===2. [http://developer.android.com/sdk/index.html Download Android SDK]=== 
 ===3. [http://developer.android.com/sdk/installing.html Install Android SDK]===
 * To Configure Eclipse's "Java Code Formatter" to use Android coding rules,
