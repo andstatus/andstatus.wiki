@@ -1,6 +1,4 @@
-AndStatus is a light-weight open Twitter and identi.ca client for Android. It supports multiple User accounts and allows you to read tweets (timelines and conversations), send Status updates and Direct messages, create Favorites etc. even when you are offline or in bad connection conditions. 
-
-AndStatus was created in December 2011 as a fork of [http://code.google.com/p/andtweet/ AndTweet] project. The new project was created specifically as a  [http://andstatus.org community initiative], not associated with any person, commercial entity and not tied to Twitter only. Since that time the project made substantial progress already, see the [[changelog| Change Log]].
+AndStatus is a light-weight Twitter and identi.ca client for Android. It supports multiple User accounts and allows you to read tweets (timelines and conversations), send Status updates and Direct messages, create Favorites etc. even when you are offline or in bad connection conditions. Open Source License.
 
 AndStatus is an open project:
 * Open for user's ideas. Please share your ideas with community and vote for implementation of the best ideas at the "[https://github.com/andstatus/andstatus/issues Issues]" page.
@@ -13,3 +11,5 @@ Follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter or [http://identi
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
 
 Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] or from [http://code.google.com/p/andstatus/downloads/list Google Project Hosting].
+
+AndStatus was created in December 2011 as a fork of [http://code.google.com/p/andtweet/ AndTweet] project. The new project was created specifically as a  [http://andstatus.org community initiative], not associated with any person, commercial entity and not tied to Twitter only. Since that time the project made substantial progress already, see the [[changelog| Change Log]].
