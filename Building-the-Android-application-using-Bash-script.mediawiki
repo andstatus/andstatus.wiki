@@ -1,5 +1,5 @@
 This page describes how to build the AndStatus application using Bash script in Terminal IDE on an Android device and in Cygwin terminal on Windows.
 
-(To be written after commit...)
+See comments in the builder.sh script: [https://github.com/andstatus/andstatus/blob/master/builder.sh builder.sh]
 
 For now please see [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign “.apk” file on an Android Phone?]
