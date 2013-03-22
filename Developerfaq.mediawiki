@@ -1,7 +1,5 @@
 Instructions for AndStatus project developers
-( TODO: Adapt for AndStatus...)
-
-Feel free to ask any questions in the (maybe here: [http://groups.google.com/group/andstatus AndStatus Google Group])!
+( TODO: Where to establish a forum for the community? )
 ==Contribute to the AndStatus Project==
 Have you been thinking about coding your own features for AndStatus and want to know how best to proceed?
 
