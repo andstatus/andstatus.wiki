@@ -1,4 +1,4 @@
-=Instructions for AndStatus project developers=
+Instructions for AndStatus project developers
 ( TODO: Adapt for AndStatus...)
 
 Feel free to ask any questions in the (maybe here: [http://groups.google.com/group/andstatus AndStatus Google Group])!
