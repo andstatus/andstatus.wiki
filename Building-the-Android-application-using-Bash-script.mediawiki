@@ -7,8 +7,7 @@ Short scenario:
 
 1. Install the "Terminal IDE" on the Android device, see [https://play.google.com/store/apps/details?id=com.spartacusrex.spartacuside&hl=en Terminal IDE]
 
-2. Copy entire AndStatus repository into Terminal IDE private storage, e.g. to "~/projects/src/Repository"
-See comments in the builder.sh script: [https://github.com/andstatus/andstatus/blob/master/builder.sh builder.sh]
+2. Copy entire AndStatus repository into Terminal IDE private storage, e.g. to "~/projects/src/Repository".
 
 3. Download android.jar file for API Level 15 (it's in the 'platforms/android-15/android.jar' folder inside SDK and place it into the path on Your device: "/storage/extSdCard/w/Android/sdk/platforms/android-15/android.jar". If you use another path, please change the line in the builder.sh script to reflect your location:
 ANDROID_JAR_PATH="/storage/extSdCard/w/Android/sdk/platforms/android-15/android.jar"
@@ -23,6 +22,8 @@ dalvikvm -Xmx100m ...
 
 6. Voila! You have 'bin/signed.apk' ready to be tested. It is signed by TEST_KEY.
 If you need to sugn your application with your own keys (like I do in order to be able to develop and to test the same application on my Windows box and on Android device (Galaxy Note), sing the "bin/unsigned.apk" file with the "ZipSigner" Android application. See [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign “.apk” file on an Android Phone?]
+
+See comments in the builder.sh script: [https://github.com/andstatus/andstatus/blob/master/builder.sh builder.sh].
 
 = Cygwin Bash terminal on Windows 7=
 
