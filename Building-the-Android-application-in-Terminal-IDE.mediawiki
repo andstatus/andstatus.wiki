@@ -1,3 +1,0 @@
-To be written after commit...
-
-For now please see [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign “.apk” file on an Android Phone?]
