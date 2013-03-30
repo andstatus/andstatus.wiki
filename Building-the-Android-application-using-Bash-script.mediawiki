@@ -12,7 +12,7 @@ Short scenario:
 3. Download android.jar file for API Level 15 (it's in the 'platforms/android-15/android.jar' folder inside SDK and place it into the path on Your device: "/storage/extSdCard/w/Android/sdk/platforms/android-15/android.jar". If you use another path, please change the line in the builder.sh script to reflect your location:
 ANDROID_JAR_PATH="/storage/extSdCard/w/Android/sdk/platforms/android-15/android.jar"
 
-4. Modify "~/system/bin/dx" script inside Terminal IDE to avoid "Out of memory" error, if it occures.
+4. Modify "~/system/bin/dx" script inside Terminal IDE to avoid "Out of memory" error, if it occurs.
 'dx' tool in TerminalIde fails to accept the -J argument e.g.: -J-Xmx100m
 So in order to get rid of the OutOfMemory error I edited the "dx" script directly by putting the argument immediately after "dalvikvm":
 dalvikvm -Xmx100m ...
@@ -21,10 +21,10 @@ dalvikvm -Xmx100m ...
 ./builder.sh
 
 6. Voila! You have 'bin/signed.apk' ready to be tested. It is signed by TEST_KEY.
-If you need to sugn your application with your own keys (like I do in order to be able to develop and to test the same application on my Windows box and on Android device (Galaxy Note), sing the "bin/unsigned.apk" file with the "ZipSigner" Android application. See [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign “.apk” file on an Android Phone?]
+If you need to sugn your application with your own keys (like I do in order to be able to develop and to test the same application on my Windows box and on Android device), sign the "bin/unsigned.apk" file with the "ZipSigner" Android application. See [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign “.apk” file on an Android Phone?]
 
 See comments in the builder.sh script: [https://github.com/andstatus/andstatus/blob/master/builder.sh builder.sh].
 
 = Cygwin Bash terminal on Windows 7=
 # Prepare environment variables, setting ("export") PATH to JDK
-# Create and place into path shell scripts for "aapt", "apkbuilder", "dx" and "signer". Actually these scripts forward the calls to the corresponding .exe and .bat files of the Android SDK for Windows.
+# Create and place into path shell scripts for "aapt", "apkbuilder", "dx" and "signer". Actually these scripts forward the calls to the corresponding .exe and .bat files of the Android SDK for Windows. Please see examples of my scripts here: [https://code.google.com/p/andstatus/downloads/detail?name=BashHelperScripts.zip BashHelperScripts.zip]
