@@ -1,5 +1,11 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+= March 2013. Version 1.13. User Timeline and Undo Reblog =
+# The new "User" timeline added. Normally when you select "User" from the list of the timelines,  timeline of the current Account is shown. But when you select the "Messages by this User" menu item, a "User" timeline for the selected User is been shown. The timeline has messages from the cache which are shown immediately. The "Reload" options menu loads the timeline from the Internet. Automatic updates setting are taken into account for automatic update/download even without the manual "Reload" command. [https://github.com/andstatus/andstatus/issues/18 Issue #18].
+# "Tweet/Blog" button can be accessed using keys. [https://github.com/andstatus/andstatus/issues/31 Issue #31].
+# In the combined timeline, actions on a selected message may be done on behalf of the selected account. I.e. not only on behalf of the account whose timeline the message belongs to. This allows subscribing to the message in one accound and replying to it from another (e.g. from the account which is more relevant to the topic of current message).
+# "Undo reblog" implemented. Each reblog (retweet) of the same message (tweet) is shown as a separate item in the timeline now. This allows to undo reblog from specific account. Information about original reblogger is stored also (in case we received the message already as a reblog).
+
 = February 2013. Version 1.12. Migration to the Twitter API v.1.1. =
 # Migration to the Twitter API v.1.1. [https://dev.twitter.com/blog/planning-for-api-v1-retirement Twitter plans to start turning off an older API after March 1], so this upgrade will be required very soon. See [ https://github.com/andstatus/andstatus/issues/30 Issue #30].
 # Fixed mentions notification in the Widget.
