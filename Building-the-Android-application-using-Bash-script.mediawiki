@@ -26,5 +26,5 @@ If you need to sugn your application with your own keys (like I do in order to b
 See comments in the builder.sh script: [https://github.com/andstatus/andstatus/blob/master/builder.sh builder.sh].
 
 = Cygwin Bash terminal on Windows 7=
-
-(to be written... does anybody care?)
+# Prepare environment variables, setting ("export") PATH to JDK
+# Create and place into path shell scripts for "aapt", "apkbuilder", "dx" and "signer". Actually these scripts forward the calls to the corresponding .exe and .bat files of the Android SDK for Windows.
