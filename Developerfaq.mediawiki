@@ -9,58 +9,22 @@ With a few easy steps you can start developing AndStatus features:
 ==== Using Eclipse (on PC) ====
 Install [http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr Eclipse] 
 * Some general installation...
-* Integrate Project issues published at ... with Eclipse Mylin Plugin using ... . 
-Update site for .. for Eclipse Mylin plugin:
-http:// ...
-Install the EGit ... plugin for Eclipse using the following update site:
-http:// ...
+* Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Eclipse Mylin Plugin using "Eclipse Mylyn to GitHub connector" . 
 ==== Develop on Your Android device! ====
 Yes this is possible now, build process is automated. Read more at [[Building-the-Android-application-using-Bash-script|Building the Android application using Bash script]].
-===2. Download Android SDK=== 
+===2. Download and install Android SDK=== 
 [http://developer.android.com/sdk/index.html Download Android SDK]
-===3. Install Android SDK===
-[http://developer.android.com/sdk/installing.html Install Android SDK]
-* To Configure Eclipse's "Java Code Formatter" to use Android coding rules,
-*# Download the formatting file from [http://geobeagle.googlecode.com/files/android-formatting.xml here]
-*# Then go to 'Preferences > Java > Code Style > Formatter > Import...' and navigate to the file you just downloaded.
-* To Configure Eclipse to organize imports according to Android rules,
-*# Download the importorder file from [http://geobeagle.googlecode.com/files/android.importorder here]
-*# Navigate to 'Preferences > Java > Code Style > Organize Imports > Import ...' and navigate to the file you just downloaded
-===4. Check out the source===
-[https://github.com/andstatus/andstatus Check out the source]
-Clone AndStatus _GIT_ repository ...
+===3. Check out the source===
+[https://github.com/andstatus/andstatus Check out the source]. Clone AndStatus _GIT_ repository ...
 
-===5. Configure your copy of the AntStatus project for OAuth===
-====5.1. Register your "AndStatus-yoursuffix" application====
+===4. Configure your copy of the AntStatus project for OAuth===
+====4.1. Register your "AndStatus-yoursuffix" application====
 Please see the screenshot below for the  settings of your application:
 
 [https://github.com/andstatus/andstatus/blob/master/res-src/AndStatus-yvolk_settings.png Screenshot of the sample AndStatus-yvolk Twitter application]
 
-====5.2. Insert your application's private keys to the project:====
+====4.2. Insert your application's private keys to the project:====
 See "[https://github.com/andstatus/andstatus/blob/master/src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
 
 ==Debugging==
-===Turning debugging info on and off===
-To turn debugging *on* you should:
-
-Start shell on your PC, connected to the device 
-:<code>sdk/tools/adb -d shell</code>
-:(to start a shell for emulator replace -d with -e in the example above)
-:or install e.g. "Better Terminal Emulator Magic" on your device and launch it
-Run the command:
-:<code>setprop log.tag.AndStatus VERBOSE</code>
-Optionally Check debug level:
-:<code>getprop log.tag.AndStatus</code>
-
-To turn debugging *off* (only ERROR level messages will be logged):
-
-Same as above, the command is: <code>setprop log.tag.AndStatus ERROR</code>
-
-
-===Restarting your device===
-* Start shell:
-:<code>android-sdk-windows\tools>adb -d shell</code>
-* Stop device:
-:<code>stop</code>
-* Start device:
-:<code>start</code>
+Set the logging level of the whole application using the "Minimum logging level" option in the "Preferences".
