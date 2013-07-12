@@ -3,6 +3,7 @@ List of changes in the [https://play.google.com/store/apps/details?id=org.andsta
 == July 2013. Version 1.16. Timeline synchronization is managed by Android core ==
 # Timeline synchronization is greatly improved because now Android itself does this smartly for us. A user can [https://support.google.com/android/answer/1663705?hl=en Configure account sync options] individually for each account with Android built-in tools (in Settings-&gt; Personal -&gt; Accounts &amp; Sync). E.g. a user may turn Auto-sync on and off for an account. As a result of this change, &quot;Automatic updates&quot; setting was removed from preferences. [https://github.com/andstatus/andstatus/issues/29 Issue #29]
 # New preference added: Notification of &quot;Commands in the queue&quot; to be sent. Off by default. [https://github.com/andstatus/andstatus/issues/23 Issue #23]
+# Creation of new identi.ca accounts disabled, sync for identi.ca accounts doesn't work. This is because the identi.ca service changed its underlying API from Twitter-compatible (StatusNet) to PumpIo. Hope to add support for the new API in a reasonable time...
 
 == June 2013. Version 1.15. Follow and Stop following a User ==
 # Follow and "Stop following a user" actions added. For a retweeted (reblogged) message you may Follow/Unfollow both a Sender and/or an Author of the message [https://github.com/andstatus/andstatus/issues/14 Issue #14]
