@@ -1,5 +1,9 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+== September 2013. Version 1.17. Pump.io support added ==
+# [http://pump.io Pump.io] is a new application by the authors of Status.net and of identi.ca service as it was before July 2013. Pmp.io is also a new engine for the [http://identi.ca identi.ca] site, which now is a part of the federated, distributed pump.io social network. AndStatus sees the whole network as one Microblogging system, supporting user accounts from all its nodes, not limiting to the identi.ca site only. After installation of this app version old identi.ca accounts and data are automatically converted to be used with the new pump.io system. [https://github.com/andstatus/andstatus/issues/34 Issue #34].
+# Internal app structure redone in order to accommodate different microblogging systems. A suite of automated tests created to increase the quality of the releases.
+
 == July 2013. Version 1.16. Timeline synchronization is managed by Android core ==
 # Timeline synchronization is greatly improved because now Android itself does this smartly for us. A user can [https://support.google.com/android/answer/1663705?hl=en Configure account sync options] individually for each account with Android built-in tools (in Settings-&gt; Personal -&gt; Accounts &amp; Sync). E.g. a user may turn Auto-sync on and off for an account. As a result of this change, &quot;Automatic updates&quot; setting was removed from preferences. [https://github.com/andstatus/andstatus/issues/29 Issue #29] Please enable Sync in Settings for your old accounts after installing this version of the application!
 # New preference added: Notification of &quot;Commands in the queue&quot; to be sent. Off by default. [https://github.com/andstatus/andstatus/issues/23 Issue #23]
