@@ -1,5 +1,15 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+== October 2013. Version 2.0. Status.net support added ==
+Added support of the "status.net"-like sites: "Even though identi.ca has changed to pump.io there are many status.net servers outside (and servers that are compatible to the status.net API)", see [https://github.com/andstatus/andstatus/issues/37 Issue #37].
+
+Actually, previously existed support for the Twitter-compatible status.net API was re-enabled with two additions: 
+
+1. The actual name of the status.net server is now customizable (it may be e.g. [https://quitter.se/andstatus quitter.se] or any compatible server). You may have several status.net accounts in AndStatus application, 
+but all of them should be on the same server. 
+
+2. Maximum number of characters in the message is being read from the server's configuration.
+
 == October 2013. Version 1.18. Act as... added for multiple accounts in one system ==
 # In a case you have more than one account in one Microblogging system, AndStatus adds one more item to the message context menu, allowing you "to act as..." another account on the same message. This feature may be very convenient when e.g. one of the users you are following as an "account1", posts a note, which is more appropriate for discussion             (replying or reblogging) as your another identity: "account2". This allows your accounts to be more focused (on one language, one topic etc.) and to avoid following the same user by more than one of your accounts.
 # "Following" timeline always shows names of the users being followed by our account(s), even for reblogged messages.
