@@ -1,12 +1,13 @@
-AndStatus is a light-weight Twitter and pump.io client for Android ([http://identi.ca identi.ca] is now one of the sites of the [http://pump.io pump.io social network]). It supports multiple User accounts and allows you to read messages (tweets, timelines and conversations), send Status updates and Direct messages, create Favorites etc. even when you are offline or in bad connection conditions. Open Source License.
+AndStatus is a light-weight Twitter, pump.io and status.net client for Android ([http://identi.ca identi.ca] is now one of the sites of the [http://pump.io pump.io social network]). It features multiple User accounts in all supported Microblogging systems and allows you to work offline, including reading and blogging/sending messages while you are offline. Open Source License.
 
 AndStatus is an open project:
 * Open for user's ideas. Please share your ideas with community and vote for implementation of the best ideas at the "[https://github.com/andstatus/andstatus/issues Issues]" page.
-* Multilingual, translated into 4 languages already (English, German, [http://yurivolkov.com/Android/AndStatus/index_ru.html Russian], French). New translations are welcomed!
+* Multilingual, translated into 4 languages already (English, German, [http://yurivolkov.com/Android/AndStatus/index_ru.html Russian], French). New translations and updtes to exisiting translations are welcomed!
 * Open Source, open for contributing developers. If you're a developer, AndStatus project will allow you to implement easily your unique features of the Microblogging client, because you can build on the working code. Please read the [[developerfaq|Developer FAQ]] page for more info.
 
-See [[changelog| Change Log]] for the history of changes. 
-Follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter or [http://identi.ca/andstatus @AndStatus] on pump.io.
+See the [[changelog| Change Log]] for the history of changes.
+
+For the latest news on the project please follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter, [http://identi.ca/andstatus @AndStatus] at pump.io or [https://quitter.se/andstatus @AndStatus] at Quitter.
 
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
 
