@@ -1,4 +1,4 @@
-AndStatus is a light-weight Twitter, pump.io and status.net client for Android ([http://identi.ca identi.ca] is now one of the sites of the [http://pump.io pump.io social network]). It features multiple User accounts in all supported Microblogging systems and allows you to work offline, including reading and blogging/sending messages while you are offline. Open Source License.
+AndStatus is a light-weight [http://twitter.com Twitter], [http://pump.io pump.io] and [http://status.net/ StatusNet] client for Android ([http://identi.ca identi.ca] is now one of the sites of the [http://pump.io pump.io social network]). It features multiple User accounts in all supported Microblogging systems and allows you to work offline, including reading and blogging/sending messages while you are offline. Open Source License.
 
 [[screenshots/scr-timeline.png|height=400px|text=The Home Timeline|alt=The Home Timeline]] .
 [[screenshots/scr-manage-accounts.png|height=400px|alt=Managing and Syncing Accounts]] .
