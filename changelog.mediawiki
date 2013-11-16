@@ -1,6 +1,10 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
-== October 2013. Version 2.0. Status.net support added ==
+== November 2013. Version 3.0. Answering in Conversation view added ==
+# When clicking on a message in a Timeline, you see the message or the whole thread. You can act on messages of this thread (reply, make favorite etc.) just like in the Timeline view [https://github.com/andstatus/andstatus/issues/40 Issue #40].
+# Theme support extended. Now AndStatus allows selecting Device Default, Light and Dark themes, using Holo themes for compatible devices. Light Theme is fixed for Android v.3+ (because the Holo.Light theme is used, not a legacy theme as for the older devices) [https://github.com/andstatus/andstatus/issues/38 Issue #38].
+
+== November 2013. Version 2.1. Status.net support added ==
 Added support of the "status.net"-like sites: "Even though identi.ca has changed to pump.io there are many status.net servers outside (and servers that are compatible to the status.net API)", see [https://github.com/andstatus/andstatus/issues/37 Issue #37].
 
 Actually, previously existed support for the Twitter-compatible status.net API was re-enabled with two additions: 
