@@ -11,7 +11,7 @@ AndStatus is an open project:
 
 See the [[changelog| Change Log]] for the history of changes.
 
-For the latest news on the project please follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter, [http://identi.ca/andstatus @AndStatus] at pump.io or [https://quitter.se/andstatus @AndStatus] at Quitter.
+For the latest news on the project please follow [https://twitter.com/AndStatus1 @AndStatus1] on Twitter, [http://identi.ca/andstatus @AndStatus@identi.ca] at pump.io or [https://quitter.se/andstatus @AndStatus@quitter.se] at Quitter.
 
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
 
