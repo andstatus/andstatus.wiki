@@ -1,5 +1,10 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+== December 2013. Version 4.0. Show the whole conversation tree including later replies ==
+# Conversation view extended to show not only previous messages (as before), but also the latest replies, if they were already downloaded. Plus other branches of the same tree are shown. Different branched are shown with indentation. [https://github.com/andstatus/andstatus/issues/50 Issue #50]
+# Combined timeline setting now persists between sessions. This is desirable for users who didn't like combined timeline turned on on every startup.
+# Fixed "Stop following" doesn't work at pump.io sites. [https://github.com/andstatus/andstatus/issues/51 Issue #51]
+
 == November 2013. Version 3.0. Answering in Conversation view added ==
 # When clicking on a message in a Timeline, you see the message or the whole thread. You can act on messages of this thread (reply, make favorite etc.) just like in the Timeline view [https://github.com/andstatus/andstatus/issues/40 Issue #40].
 # Theme support extended. Now AndStatus allows selecting Device Default, Light and Dark themes, using Holo themes for compatible devices. Light Theme is fixed for Android v.3+ (because the Holo.Light theme is used, not a legacy theme as for the older devices) [https://github.com/andstatus/andstatus/issues/38 Issue #38].
