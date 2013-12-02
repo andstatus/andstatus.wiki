@@ -7,7 +7,7 @@ AndStatus is a light-weight [http://twitter.com Twitter], [http://pump.io pump.i
 AndStatus is an open project:
 * Open for user's ideas. Please share your ideas with community and vote for implementation of the best ideas at the "[https://github.com/andstatus/andstatus/issues Issues]" page.
 * Multilingual, translated into 4 languages already (English, German, [http://yurivolkov.com/Android/AndStatus/index_ru.html Russian], French). New translations and updates to existing translations are welcomed!
-* Open Source, open for contributing developers. If you're a developer, AndStatus project will allow you to implement easily your unique features of the Microblogging client, because you can build on the working code. The code is commented and has links to related information in the Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling  AndStatus.
+* Open Source, open for contributing developers. If you're a developer, AndStatus project will allow you to implement easily your unique Microblogging client features, because you can build on working code and use a suite of automated tests. The code is commented and has links to related information in the Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling  AndStatus.
 
 See the [[changelog| Change Log]] for the history of changes.
 
