@@ -26,5 +26,7 @@ Please see the screenshot below for the  settings of your application:
 ====4.2. Insert your application's private keys to the project:====
 See "[https://github.com/andstatus/andstatus/blob/master/src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
 
-==Debugging==
-Set the logging level of the whole application using the "Minimum logging level" option in the "Preferences".
+==Testing and Debugging==
+# Set the logging level of the whole application using the "Minimum logging level" option in the "Preferences".
+# Use and enhance a suite of automated tests to help you debug your code and understand how the System works. The tests in this suite not only do Unit testing of components, but they also create AndStatus accounts locally, add messages to the database, open activities and press buttons on them. And of course, they check results. As a result, the Test suite is almost Integration test of all local components. Only connection to remote servers is not tested automatically. Test suite has its own Android project, located under [https://github.com/andstatus/andstatus/tree/master/tests "tests" directory].
+# Check and fix your code using modern tools of static code analysis. AndStatus has [https://github.com/andstatus/andstatus/blob/master/sonar-project.properties a configuration file] for launching [http://www.sonarqube.org/ SonarQube]
