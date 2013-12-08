@@ -1,5 +1,9 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+== December 2013. Version 5.0. (88) Option to show avatars added ==
+# Avatars are displayed by default for new installations, but are turned off for upgrades to preserve familiar environment of existing users. In order to turn avatars on please go to Preferences-Appearance and set the "Display Avatars" checkbox. [https://github.com/andstatus/andstatus/issues/39 Issue #39]
+# Fixed "Added accounts are lost when App is moved to SD Card" by adding to the AndroidManifest explicit declaration that AndStatus is allowed to be installed on internal storage only [https://github.com/andstatus/andstatus/issues/21 Issue #21]. In short: Losing application accounts after moving the app to SD card is expected Android system behavior. In order to address this limitation, AndStatus offers Storage - "Use External Storage" option for its data.
+
 == December 2013. Version 4.1. (87) User timeline improved ==
 # Combined "User" Timeline shows messages by all my accounts, not only by currently selected, as it was before [https://github.com/andstatus/andstatus/issues/45 Issue #45].
 # Convenience: If "User" is current timeline, and we see messages by one of my accounts, changing current account doesn't change timeline type, as it was before.
