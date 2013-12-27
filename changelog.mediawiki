@@ -1,5 +1,11 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+== December 2013. Version 6.0. (90) Multiple instancies of Microblogging systems ==
+# "Type of Microblogging system" ("twitter" / "pump.io" / "status.net" ) separated from the "Microblogging System" of one of these types. Names of these systems are currently: "Twitter" , "pump.io" , and lots of systems of the status.net type with their own Names and Hosts, e.g. "Quitter" at the "quitter.se" host, "Friendica" at some of its hosts ("hubs") etc. Now User may create any number of "Microblogging systems" of the three existing types. In practice, this is mostly useful for the "status.net" sites, including [https://quitter.se Quitter] and [https://github.com/andstatus/andstatus/issues/55 Friendica]. See "Preferences"-"Manage Microblogging Systems" menu item.
+# Implemented "More than one StatusNet server" [https://github.com/andstatus/andstatus/issues/58 Issue #58]
+# Added "Allow HTML content" option for each Microblogging system, which allows to see formatted message content. Pump.io and Friendi.ca support HTML formating in messages. [https://github.com/andstatus/andstatus/issues/60 Issue #60]
+# Host of each Microblogging system may be configured. This may allow, for example, connection to the Twitter sites through proxy server. On the other hand, this may be not exactly what [https://github.com/andstatus/andstatus/issues/43 Issue #43 "Implement Connection via proxy"] mean.
+
 == December 2013. Version 5.1. (89) Option to show avatars added ==
 # Avatars are displayed by default for new installations, but are turned off for upgrades to preserve familiar environment of existing users. In order to turn avatars on please go to Preferences-Appearance and set the "Display Avatars" checkbox. [https://github.com/andstatus/andstatus/issues/39 Issue #39]
 # Fixed "Added accounts are lost when App is moved to SD Card" by adding to the AndroidManifest explicit declaration that AndStatus is allowed to be installed on internal storage only [https://github.com/andstatus/andstatus/issues/21 Issue #21]. In short: Losing application accounts after moving the app to SD card is expected Android system behavior. In order to address this limitation, AndStatus offers Storage - "Use External Storage" option for its data.
