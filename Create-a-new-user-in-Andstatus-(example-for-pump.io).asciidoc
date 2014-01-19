@@ -1,0 +1,32 @@
+- Menu button > Preferences > Manage Accounts
+Will open Androids "Accounts and Sync Settings" 
+
+(On Android 4.x or on tablets you may find yourself in the general settings and have to scroll down to Accounts)
+
+- In the Accounts settings click Add Account and choose Andstatus
+
+- Tap on "Type:?" and select either Pump.io, Statusnet (may be named differently if you've already registered a Statusnet account), or Twitter. In this example, we want Pump.io
+
+- Tap on the new "Webfinger ID" button and enter your account name, e.g. myname@identi.ca or yourname@fmrl.me
+
+- Now tap "Add an account" on top of the screen
+
+- A web browser screen will open with your Pump.io instance's Login dialogue. Enter your plain account name again (without @identi.ca this time) and your password, then tap "Login"
+
+- If you get asked whether you want your browser to remember your password, say "Not now"
+
+- If you get an "internal error" message, that's pump.io's way to say "something's wrong with your credentials"
+
+- You should get an "Authorize" confirmation page, tap "authorize"
+
+- Now a "Reverify credentials" menu item will appear, but that's not what you ant now, just tap your phone's "Back" button
+
+- Tap "Back" again to leave Andstatus's Settings area
+
+- You may have to change to the new account by selecting on top of the screen "Home", "for", "myaccount/identi.ca"
+
+- Now "Loading" and a waiting animation should appear for some seconds 
+
+- Now you should see your timeline. You're done.
+
+(Tested on an Android 2.3.x phone)
