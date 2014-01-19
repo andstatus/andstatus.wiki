@@ -1,5 +1,5 @@
 - Menu button > Preferences > Manage Accounts
-Will open Androids "Accounts and Sync Settings" 
+will open Androids "Accounts and Sync Settings" 
 
 (On Android 4.x or on tablets you may find yourself in the general settings and have to scroll down to Accounts)
 
