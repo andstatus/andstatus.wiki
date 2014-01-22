@@ -15,4 +15,4 @@ For the latest news on the project please follow [https://twitter.com/AndStatus1
 
 See the ScreenShots of [https://play.google.com/store/apps/details?id=org.andstatus.app AndStatus at Google Play] to help you convince yourself that it's really worth to be installed on your Android device.
 
-Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] or from [http://code.google.com/p/andstatus/downloads/list Google Project Hosting]. [https://f-droid.org/repository/browse/?fdfilter=AndStatus&fdid=org.andstatus.app F-Droid Open Source Repository] also distributes this application, but with it's own signature. 
+Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play]. [https://f-droid.org/repository/browse/?fdfilter=AndStatus&fdid=org.andstatus.app F-Droid Open Source Repository] also distributes this application, but with it's own signature. 
