@@ -1,5 +1,10 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
+== February 2014. Version 7.0. (94) Design for the Novice ==
+# Getting started with AndStatus simplified, including creation of the first user account. See [https://github.com/andstatus/andstatus/issues/75 Issue #75]
+# Action bar added to the "Settings" and "Account" screens (for Android 4.x+) in order to show a "Way back" to a User. These screens have new, more common names.
+#"Manage accounts" link in AndStatus Settings now leads directly to the list of accounts avoiding long Android's "System Settings" list. This simplifies working with existing accounts. In order to add the second and further accounts an additional button created. Note: In order to delete an account a User still has to go to the native Android interface: System Settings-&gt;Accounts.
+#A User Guide updated (English and Russian translations). The User Guide is available by tapping the "Learn more" button on the "About AndStatus" screen.
 == January 2014. Version 6.3. (93) Multiple instances of Microblogging systems ==
 # "Type of Microblogging system" ("twitter" / "pump.io" / "status.net" ) separated from the "Microblogging System" of one of these types. Names of these systems are currently: "Twitter" , "pump.io" , and lots of systems of the status.net type with their own Names and Hosts, e.g. "Quitter" at the "quitter.se" host, "Friendica" at some of its hosts ("hubs") etc. Now User may create any number of "Microblogging systems" of the three existing types. In practice, this is mostly useful for the "status.net" sites, including [https://quitter.se Quitter] and [https://github.com/andstatus/andstatus/issues/55 Friendica]. See "Preferences"-"Manage Microblogging Systems" menu item.
 # Implemented "More than one StatusNet server" [https://github.com/andstatus/andstatus/issues/58 Issue #58]
