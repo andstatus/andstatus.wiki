@@ -1,6 +1,6 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
 
-== April 2014. Version 8.3. (99) Public Timeline and Global Search ==
+== April 2014. Version 8.4. (100) Public Timeline and Global Search ==
 # "Public" Timeline added to the list of available timelines. The latest messages from the Public Timeline may be fetched on demand for StatusNet-type microblogging systems via "Reload" context menu item. See [https://github.com/andstatus/andstatus/issues/73 Issue #73]. Public timeline is per a Microblogging system, not per an Account.
 # Context menu on Public Timeline has a "Global search" item, allowing searching messages online for Twitter and StatusNet-type systems (requires Internet connection). [https://github.com/e14n/pump.io/issues/503 Pump.io doesn't have a global search service yet].<br/> Thus the Public timeline shows both messages, "Reloaded" from Public Timeline directly, and messages, retrieved via: "Global Search", "Messages by this User" and Messages, automatically retrieved for Conversation trees.
 # Options menu in Account activity allows to open Settings e.g. to add new Microblogging system.
