@@ -1,6 +1,12 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
+== June 2014. v.9.0. (102) Backup/Restore and Syncing indicator ==
+# Application data backup and restore implemented. Preferences, messages and accounts with their credentials are backed up. Avatars are not. See [https://github.com/andstatus/andstatus/issues/86 Issue #86]. This feature may be used in two ways: 
+## Manual backup at any time to SD card (Settings->Storage->Backup application data) and manual restore after reinstall (Settings->Storage->Restore application data).
+## Automatic backup and restore by Android system. This may work for some devices, but is useless for the most users due to Android system internal limitations (see [https://github.com/andstatus/andstatus/pull/49 the discussion]).
+# AndStatus syncing indicator is added. To turn this new feature on, go to Settings->Syncing->Syncing indicator on timeline. See [https://github.com/andstatus/andstatus/issues/63 Issue #63].
+# Added an option to change Connection timeout, which defaults to 30 seconds. (go to Settings->Syncing->Connection timeout) Increasing this value may improve connections with slow servers. See [https://github.com/andstatus/andstatus/issues/83 Issue #83].
 
-== April 2014. Version 8.4. (100) Public Timeline and Global Search ==
+== April 2014. v.8.4. (100) Public Timeline and Global Search ==
 # "Public" Timeline added to the list of available timelines. The latest messages from the Public Timeline may be fetched on demand for StatusNet-type microblogging systems via "Reload" context menu item. See [https://github.com/andstatus/andstatus/issues/73 Issue #73]. Public timeline is per a Microblogging system, not per an Account.
 # Context menu on Public Timeline has a "Global search" item, allowing searching messages online for Twitter and StatusNet-type systems (requires Internet connection). [https://github.com/e14n/pump.io/issues/503 Pump.io doesn't have a global search service yet].<br/> Thus the Public timeline shows both messages, "Reloaded" from Public Timeline directly, and messages, retrieved via: "Global Search", "Messages by this User" and Messages, automatically retrieved for Conversation trees.
 # Options menu in Account activity allows to open Settings e.g. to add new Microblogging system.
@@ -10,37 +16,37 @@ List of changes in the [https://play.google.com/store/apps/details?id=org.andsta
 # Fixed "Preserve screen position after content update". As a Timeline is being updated in the background, new messages don't cause unexpected list scrolling any more. See [https://github.com/andstatus/andstatus/issues/7 Issue #7].
 # [https://loadaverage.org/ LoadAverage] and [http://status.vinilox.eu/ Vinilox] "GNU social" sites are preconfigured, in addition to [https://quitter.se/ Quitter].
 
-== February 2014. Version 7.1. (95) Design for the Novice ==
+== February 2014. v.7.1. (95) Design for the Novice ==
 # Getting started with AndStatus simplified, including creation of the first user account. See [https://github.com/andstatus/andstatus/issues/75 Issue #75]
 # Action bar added to the "Settings" and "Account" screens (for Android 4.x+) in order to show a "Way back" to a User. These screens have new, more common names.
 #"Manage accounts" link in AndStatus Settings now leads directly to the list of accounts avoiding long Android's "System Settings" list. This simplifies working with existing accounts. In order to add the second and further accounts an additional button created. Note: In order to delete an account a User still has to go to the native Android interface: System Settings-&gt;Accounts.
 #A User Guide updated (English and Russian translations). The User Guide is available by tapping the "Learn more" button on the "About AndStatus" screen.
 
-== January 2014. Version 6.3. (93) Multiple instances of Microblogging systems ==
+== January 2014. v.6.3. (93) Multiple instances of Microblogging systems ==
 # "Type of Microblogging system" ("twitter" / "pump.io" / "status.net" ) separated from the "Microblogging System" of one of these types. Names of these systems are currently: "Twitter" , "pump.io" , and lots of systems of the status.net type with their own Names and Hosts, e.g. "Quitter" at the "quitter.se" host, "Friendica" at some of its hosts ("hubs") etc. Now User may create any number of "Microblogging systems" of the three existing types. In practice, this is mostly useful for the "status.net" sites, including [https://quitter.se Quitter] and [https://github.com/andstatus/andstatus/issues/55 Friendica]. See "Preferences"-"Manage Microblogging Systems" menu item.
 # Implemented "More than one StatusNet server" [https://github.com/andstatus/andstatus/issues/58 Issue #58]
 # Added "Allow HTML content" option for each Microblogging system, which allows to see formatted message content. Pump.io and Friendi.ca support HTML formatting in messages. [https://github.com/andstatus/andstatus/issues/60 Issue #60]
 # Host of each Microblogging system may be configured. This may allow, for example, connection to the Twitter sites through proxy server. On the other hand, this may be not exactly what [https://github.com/andstatus/andstatus/issues/43 Issue #43 "Implement Connection via proxy"] mean.
 
-== December 2013. Version 5.1. (89) Option to show avatars added ==
+== December 2013. v.5.1. (89) Option to show avatars added ==
 # Avatars are displayed by default for new installations, but are turned off for upgrades to preserve familiar environment of existing users. In order to turn avatars on please go to Preferences-Appearance and set the "Display Avatars" checkbox. [https://github.com/andstatus/andstatus/issues/39 Issue #39]
 # Fixed "Added accounts are lost when App is moved to SD Card" by adding to the AndroidManifest explicit declaration that AndStatus is allowed to be installed on internal storage only [https://github.com/andstatus/andstatus/issues/21 Issue #21]. In short: Losing application accounts after moving the app to SD card is expected Android system behavior. In order to address this limitation, AndStatus offers Storage - "Use External Storage" option for its data.
 
-== December 2013. Version 4.1. (87) User timeline improved ==
+== December 2013. v.4.1. (87) User timeline improved ==
 # Combined "User" Timeline shows messages by all my accounts, not only by currently selected, as it was before [https://github.com/andstatus/andstatus/issues/45 Issue #45].
 # Convenience: If "User" is current timeline, and we see messages by one of my accounts, changing current account doesn't change timeline type, as it was before.
 # Fixes for Android v.2.x: Improved Conversation view (colored lines added!), message text color fixed.
 
-== December 2013. Version 4.0. (86) Show the whole conversation tree including later replies ==
+== December 2013. v.4.0. (86) Show the whole conversation tree including later replies ==
 # Conversation view extended to show not only previous messages (as before), but also the latest replies, if they were already downloaded. Plus other branches of the same tree are shown. Different branched are shown with indentation. [https://github.com/andstatus/andstatus/issues/50 Issue #50]
 # Combined timeline setting now persists between sessions. This is desirable for users who didn't like combined timeline turned on on every startup.
 # Fixed "Stop following" doesn't work at pump.io sites. [https://github.com/andstatus/andstatus/issues/51 Issue #51]
 
-== November 2013. Version 3.0. (85) Answering in Conversation view added ==
+== November 2013. v.3.0. (85) Answering in Conversation view added ==
 # When clicking on a message in a Timeline, you see the message or the whole thread. You can act on messages of this thread (reply, make favorite etc.) just like in the Timeline view [https://github.com/andstatus/andstatus/issues/40 Issue #40].
 # Theme support extended. Now AndStatus allows selecting Device Default, Light and Dark themes, using Holo themes for compatible devices. Light Theme is fixed for Android v.3+ (because the Holo.Light theme is used, not a legacy theme as for the older devices) [https://github.com/andstatus/andstatus/issues/38 Issue #38].
 
-== November 2013. Version 2.1. (84) Status.net support added ==
+== November 2013. v.2.1. (84) Status.net support added ==
 Added support of the "status.net"-like sites: "Even though identi.ca has changed to pump.io there are many status.net servers outside (and servers that are compatible to the status.net API)", see [https://github.com/andstatus/andstatus/issues/37 Issue #37].
 
 Actually, previously existed support for the Twitter-compatible status.net API was re-enabled with two additions: 
@@ -50,41 +56,41 @@ but all of them should be on the same server.
 
 2. Maximum number of characters in the message is being read from the server's configuration.
 
-== October 2013. Version 1.18 (81) Act as... added for multiple accounts in one system ==
+== October 2013. v.1.18 (81) Act as... added for multiple accounts in one system ==
 # In a case you have more than one account in one Microblogging system, AndStatus adds one more item to the message context menu, allowing you "to act as..." another account on the same message. This feature may be very convenient when e.g. one of the users you are following as an "account1", posts a note, which is more appropriate for discussion             (replying or reblogging) as your another identity: "account2". This allows your accounts to be more focused (on one language, one topic etc.) and to avoid following the same user by more than one of your accounts.
 # "Following" timeline always shows names of the users being followed by our account(s), even for reblogged messages.
 # Accounts in the "Select an Account" list are sorted alphabetically. Accounts, which are not successfully authenticated, are shown in parentheses. Go to "Manage accounts" to fix them.
 # Fixed User follow/unfollow action for pump.io.
 
-== September 2013. Version 1.17. (79) Pump.io support added ==
+== September 2013. v.1.17. (79) Pump.io support added ==
 # [http://pump.io Pump.io] is a new application by the authors of Status.net and of identi.ca service as it was before July 2013. Pmp.io is also a new engine for the [http://identi.ca identi.ca] site, which now is a part of the federated, distributed pump.io social network. AndStatus sees the whole network as one Microblogging system, supporting user accounts from all its nodes, not limiting to the identi.ca site only. After installation of this app version old identi.ca accounts and data are automatically converted to be used with the new pump.io system. [https://github.com/andstatus/andstatus/issues/34 Issue #34].
 # Internal app structure redone in order to accommodate different microblogging systems. A suite of automated tests created to increase the quality of the releases.
 
-== July 2013. Version 1.16. (77) Timeline synchronization is managed by Android core ==
+== July 2013. v.1.16. (77) Timeline synchronization is managed by Android core ==
 # Timeline synchronization is greatly improved because now Android itself does this smartly for us. A user can [https://support.google.com/android/answer/1663705?hl=en Configure account sync options] individually for each account with Android built-in tools (in Settings-&gt; Personal -&gt; Accounts &amp; Sync). E.g. a user may turn Auto-sync on and off for an account. As a result of this change, &quot;Automatic updates&quot; setting was removed from preferences. [https://github.com/andstatus/andstatus/issues/29 Issue #29] Please enable Sync in Settings for your old accounts after installing this version of the application!
 # New preference added: Notification of &quot;Commands in the queue&quot; to be sent. Off by default. [https://github.com/andstatus/andstatus/issues/23 Issue #23]
 # Creation of new identi.ca accounts disabled, sync for identi.ca accounts doesn't work. This is because the identi.ca service changed its underlying API from Twitter-compatible (StatusNet) to PumpIo. Hope to add support for the new API in a reasonable time...
 
-== June 2013. Version 1.15. (75) Follow and Stop following a User ==
+== June 2013. v.1.15. (75) Follow and Stop following a User ==
 # Follow and "Stop following a user" actions added. For a retweeted (reblogged) message you may Follow/Unfollow both a Sender and/or an Author of the message [https://github.com/andstatus/andstatus/issues/14 Issue #14]
 # "Following" timeline added. This new timeline shows one latest message per followed user (per account in the "combined" view). You may Stop following a User right from this timeline.
 
-== April 2013. Version 1.14. (73) Managing accounts is easier now ==
+== April 2013. v.1.14. (73) Managing accounts is easier now ==
 # Now it takes less steps for the User to start using this application after creation of the first AndStatus account.
 # Internal code fixing aimed at improving concurrency management.
 
-== March 2013. Version 1.13. (72) User Timeline and Undo Reblog ==
+== March 2013. v.1.13. (72) User Timeline and Undo Reblog ==
 # The new "User" timeline added. Normally when you select "User" from the list of the timelines,  timeline of the current Account is shown. But when you select the "Messages by this User" context menu item, a "User" timeline for the selected User is been shown. The timeline has messages from the cache which are shown immediately. The "Reload" options menu loads the timeline from the Internet. If you have "Automatic updates" enabled in preferences, the User's timeline will be updated asynchronously even without the manual "Reload" command. [https://github.com/andstatus/andstatus/issues/18 Issue #18].
 # "Tweet/Blog" button can be accessed using keys. [https://github.com/andstatus/andstatus/issues/31 Issue #31].
 # In the combined timeline, actions on a selected message may be done on behalf of the selected account. I.e. not only on behalf of the account whose timeline the message belongs to. This allows subscribing to the message in one accound and replying to it from another (e.g. from the account which is more relevant to the topic of current message).
 # "Undo reblog" implemented. Each reblog (retweet) of the same message (tweet) is shown as a separate item in the timeline now. This allows to undo reblog from specific account. Information about original reblogger is stored also (in case we received the message already as a reblog).
 # Help (welcome) screen improved and it gives now more information for the first time users.
 
-== February 2013. Version 1.12. (70) Migration to the Twitter API v.1.1. ==
+== February 2013. v.1.12. (70) Migration to the Twitter API v.1.1. ==
 # Migration to the Twitter API v.1.1. [https://dev.twitter.com/blog/planning-for-api-v1-retirement Twitter plans to start turning off an older API after March 1], so this upgrade will be required very soon. See [ https://github.com/andstatus/andstatus/issues/30 Issue #30].
 # Fixed mentions notification in the Widget.
 
-== December 2012. Version 1.11. (69) Combined timeline added. ==
+== December 2012. v.1.11. (69) Combined timeline added. ==
 # Terminology, independent from twitter.com, is used. From now on we will avoid all proprietary terms for non-Twitter accounts. At the same time, in order to comply with Twitter "Developer Display Requirements", we will use alternative (Twitter's proprietary) terms "tweet" and "retweet" in Twitter accounts and messages ("tweets"). See [https://github.com/andstatus/andstatus/issues/15 Issue #15].
 # Combined timeline added. In a case of many accounts it's becoming harder to check for new messages in each account. A "Combined timeline" allows both read all new messages in one stream and search for all messages stored locally in all accounts, even if they were downloaded from different systems. The "Home Combined" timeline shows not only messages from "Home" timelines of all accounts, but also messages, downloaded during other requests: e.g. previous messages of Conversations. You can do all usual operations with messages in the Combined Timeline, including favoriting, replying and reblogging.
 # Timeline type selection (Home/Favorites/Mentions/Direct Messages) moved from a legacy "Options menu" to the top bar.
@@ -92,13 +98,13 @@ but all of them should be on the same server.
 # Application Help screens rearranged and are accessible through Preferences-"About AndStatus" menu. You may use swipe gestures to turn help pages left and right. Change Log is also accessible locally via Preferences-"Change Log".
 # In case you have accounts from more that one Microblogging system, the "Select an account" button shows not only username but but name of the system also. See [https://github.com/andstatus/andstatus/issues/24 Issue #24].
 
-== August 2012. Version 1.10. (62) Share via AndStatus ==
+== August 2012. v.1.10. (62) Share via AndStatus ==
 # "Share via AndStatus" added for text data (including Web page sharing). E.g. in a Web browser select "Share" menu item and you will see "AndStatus" in the list of destinations. Choose AndStatus, and the page title and its URL will be inserted into the new tweet.
 
-== August 2012. Version 1.9. (61) Conversation view ==
+== August 2012. v.1.9. (61) Conversation view ==
 # Single message (Tweet) view expanded to show full conversation in case the Tweet is a reply to other Tweet. Previous Tweets are being retrieved asynchronously.
 
-== August 2012. Version 1.8. (59) identi.ca support added ==
+== August 2012. v.1.8. (59) identi.ca support added ==
 # Identi.ca support added. Currently only basic authentication works (i.e. no OAuth for identi.ca yet).
 
 == July 2012. Versions 1.6 - 1.7. (58) Send Direct Message added ==
@@ -108,13 +114,13 @@ but all of them should be on the same server.
 # Too long "wake lock" fixed. This should considarably decrease energy consumption of the device.
 # Manage Accounts code adapted for Jelly Bean. The app works ok on Android v.2.2 - 4.1 now.
 
-== June 2012. Version 1.5. (56) Multiple User accounts support ==
+== June 2012. v.1.5. (56) Multiple User accounts support ==
 # Multiple User Accounts support implemented. User can easily switch timeline between accounts.
 # Accounts are managed using Android Account Manager (in "Accounts and sync" device settings). This is why new permissions were added.
 # Fix for "Use External Storage" option for Android v.4.0. This fix forced us to compile package against Android v.4.0 (API 15). However AndStatus still works for Android v.2.2 and higher.
 # Fixed Search and "Loading..." layouts for Android v.4.0.
 
-== March 2012. Version 1.4.2. (55) "Native" Retweets, Advanced Data Model and moving to Android 2.2 ==
+== March 2012. v.1.4.2. (55) "Native" Retweets, Advanced Data Model and moving to Android 2.2 ==
 # "Native" Retweet implemented. Tweets retweeted in AndStatus  are shown as "Retweeted" in twitter.com also.
 # Home timeline shows authors of Retweets, not users who retweeted them.
 # WRITE_EXTERNAL_STORAGE permission was added to the Manifest. Otherwise "Use External Storage" doesn't work (after compilation for API 8. It worked for API 3 though..).
@@ -123,13 +129,13 @@ but all of them should be on the same server.
 ## Multiple Instant messaging systems (twitter.com, identi.ca etc.).
 ## References between messages (tweets, dents, statuses…), Users and Accounts.
 Unfortunately advanced SQL queries used in the code are not supported by the [http://stackoverflow.com/questions/2421189/version-of-sqlite-used-in-android SQLite engine built-in Android] prior to v.2.2 (API 8). This means that this updated application works only on Android v.2.2 and above.
-== February 2012. Version 1.3.2. (52) "Use External Storage" option ==
+== February 2012. v.1.3.2. (52) "Use External Storage" option ==
 # Added "Use External Storage" option. When a User changes this option, System moves database file to External storage  and back when this option is set to use Internal storage.
 
-== January 2012. Version 1.2.5 ==
+== January 2012. v.1.2.5 ==
 # Deprecated "Statuses/friends_timeline" API changed to "statuses/home_timeline". "Friends" menu item replaced with "Home" to reflect this change. 
 
-== December 2011. Version 1.2.4 ==
+== December 2011. v.1.2.4 ==
 # AndStatus Forked from AndTweet application. The new project was created specifically as a community initiative, not associated with any person, commercial entity and not tied to Twitter only. 
 # http://andstatus.org project domain registered.
 # Implemented "Move Enter your tweet here field to it's own screen" request.
@@ -137,7 +143,7 @@ Unfortunately advanced SQL queries used in the code are not supported by the [ht
 # Improved interface of the "User credentials" group of Preferences to make it more clear for new users.
 
 == Below is the list of changes in Android Market versions of the AndStatus app when it was "AndTweet" yet ==
-=== September 2011. Version 1.1.7 ===
+=== September 2011. v.1.1.7 ===
 # Working offline or in bad connection conditions is implemented. Now User doesn't have to wait for the "Command execution on a Server" after updating his status (i.e. sending a tweet) and may continue reading and writing tweets, making them Favorite etc. while !AndTweet stores all the commands in the queue and retries delivery upon every automatic update and also during any manual command (Reload or Status update). User is being notified about number of messages currently in the Output queue (If Notifications are being enabled). Queues of unsent commands persist in the phone's memory. Even after shutdown for Android v.1.6 and up. 
 # Changes in the application permissions. Two (location) permissions were removed, one permission was added to help asynchronous message delivery (ACCESS_NETWORK_STATE). 
 # Improved user experience during initial configuration till first tweets loading. 
@@ -146,7 +152,7 @@ Unfortunately advanced SQL queries used in the code are not supported by the [ht
 # New Preference "Minimum logging level" added to allow changing Logging level from within the application Preferences. 
 # Code optimizations and bugs fixes... 
 
-=== February 2011. Version 1.0.5 ===
+=== February 2011. v.1.0.5 ===
 # "Favorites" list added, favorites are protected from automatic deletion
 # Click on Widget opens the newest timeline in this order: messages, mentions, tweets
 # Maximum History time (to store tweets) is 1 year now
