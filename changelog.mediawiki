@@ -1,10 +1,13 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
-== June 2014. v.9.0. (102) Backup/Restore and Syncing indicator ==
+== June 2014. v.9.0. (103) Backup/Restore and Syncing indicator ==
 # Application data backup and restore implemented. Preferences, messages and accounts with their credentials are backed up. Avatars are not. See [https://github.com/andstatus/andstatus/issues/86 Issue #86]. This feature may be used in two ways: 
 ## Manual backup at any time to SD card (Settings->Storage->Backup application data) and manual restore after reinstall (Settings->Storage->Restore application data).
 ## Automatic backup and restore by Android system. This may work for some devices, but is useless for the most users due to Android system internal limitations (see [https://github.com/andstatus/andstatus/pull/49 the discussion]).
 # AndStatus syncing indicator is added. To turn this new feature on, go to Settings->Syncing->Syncing indicator on timeline. See [https://github.com/andstatus/andstatus/issues/63 Issue #63].
 # Added an option to change Connection timeout, which defaults to 30 seconds. (go to Settings->Syncing->Connection timeout) Increasing this value may improve connections with slow servers. See [https://github.com/andstatus/andstatus/issues/83 Issue #83].
+# Overflow button added to Action bars of Activities, which have Options menus.
+# BOOT_COMPLETED permission added in order to update a Widget after boot.
+# AndStatus cannot add new Twitter account for Android before 4.2 (before API 17). See [https://github.com/andstatus/andstatus/issues/92 Issue #92].
 
 == April 2014. v.8.4. (100) Public Timeline and Global Search ==
 # "Public" Timeline added to the list of available timelines. The latest messages from the Public Timeline may be fetched on demand for StatusNet-type microblogging systems via "Reload" context menu item. See [https://github.com/andstatus/andstatus/issues/73 Issue #73]. Public timeline is per a Microblogging system, not per an Account.
