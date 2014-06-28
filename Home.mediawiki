@@ -1,8 +1,18 @@
 AndStatus is a traffic-efficient microblogging client for [http://twitter.com Twitter], [http://status.net/ StatusNet] ([http://www.gnu.org/software/social/ GNU social]) and [http://pump.io pump.io], for Android devices. It combines your accounts in all Microblogging systems into one Timeline and allows you to work offline, including reading and blogging/sending messages (tweets, notices etc.) while you are offline. Open Source License.
 
+Differentiating features of AndStatus:
+* Many accounts in different Microblogging systems. You may have several accounts in each system, e.g. for different purposes, and write/reply as any "You".
+* Tweets/messages/user avatars are being synced in a background, when your device have a good connection. You may read and reply to them even when there is no Internet connection at all. Cached data may be stored for years or for several days only - it's your choice. 
+* You don't need to be online even to post your updates: not sent status updates are kept (in the "retry queue") even after device reboot. They will be sent when there will be a chance...
+* Convenient "Conversation view" of related tweets (as a colored tree), including newer tweets that were posted later than currently selected tweet.
+* "Global search" allows searching public messages in all registered Microblogging systems with one query.
+* Easily backup and restore accounts and data between your devices.
+* It's free and without ads.
+
 [[screenshots/scr-timeline.png|height=400px|text=The Home Timeline|alt=The Home Timeline]] .
 [[screenshots/scr-manage-accounts.png|height=400px|alt=Managing and Syncing Accounts]] .
-[[screenshots/scr-contextmenu.png|height=400px|alt=Context Menu]]
+[[screenshots/scr-contextmenu.png|height=400px|alt=Context Menu]] .
+[[screenshots/scr-conversation-tree-avatars.png|height=400px|alt=Conversation tree]]
 
 Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play]. Other options:
 [https://f-droid.org/repository/browse/?fdfilter=AndStatus&fdid=org.andstatus.app F-Droid Open Source Repository] distributes this application also, but with it's own signature. 
