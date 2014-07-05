@@ -1,4 +1,4 @@
-AndStatus is a traffic-efficient microblogging client for [http://twitter.com Twitter], [http://status.net/ StatusNet] ([http://www.gnu.org/software/social/ GNU social]) and [http://pump.io pump.io], for Android devices. It combines your accounts in all Microblogging systems into one Timeline and allows you to work offline, including reading and blogging/sending messages (tweets, notices etc.) while you are offline. Open Source License.
+AndStatus is a traffic-efficient microblogging client for [http://twitter.com Twitter], [http://gnu.io/ GNU social] ([http://status.net/ StatusNet]) and [http://pump.io pump.io], for Android devices. It combines your accounts in all Microblogging systems into one Timeline and allows you to work offline, including reading and blogging/sending messages (tweets, notices etc.) while you are offline. Open Source License.
 
 Differentiating features of AndStatus:
 * Many accounts in different Microblogging systems. You may have several accounts in each system, e.g. for different purposes, and write/reply as any "You".
@@ -19,7 +19,7 @@ Download AndStatus from [https://play.google.com/store/apps/details?id=org.andst
 
 See the  [[changelog|Change Log]] for the history of changes.
 
-For the latest news on the project please follow [https://loadaverage.org/andstatus @AndStatus@loadaverage.org] at Quitter, [https://twitter.com/AndStatus1 @AndStatus1] at Twitter or [http://identi.ca/andstatus @AndStatus@identi.ca] at pump.io.
+For the latest news on the project please follow [https://loadaverage.org/andstatus @AndStatus@loadaverage.org] at LoadAverage, [https://twitter.com/AndStatus1 @AndStatus1] at Twitter or [http://identi.ca/andstatus @AndStatus@identi.ca] at pump.io.
 
 AndStatus is an open project:
 * Open for user's ideas. Please share your ideas with community and vote for implementation of the best ideas at the "[https://github.com/andstatus/andstatus/issues Issues]" page.
