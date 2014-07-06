@@ -1,5 +1,5 @@
-List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] versions of AndStatus
-== June 2014. v.9.0. (103) Backup/Restore and Syncing indicator ==
+List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
+== July 2014. v.9.1. (104) Backup/Restore and Syncing indicator ==
 # Application data backup and restore implemented. Preferences, messages and accounts with their credentials are backed up. Avatars are not. See [https://github.com/andstatus/andstatus/issues/86 Issue #86]. This feature may be used in two ways: 
 ## Manual backup at any time to SD card (Settings->Storage->Backup application data) and manual restore after reinstall (Settings->Storage->Restore application data).
 ## Automatic backup and restore by Android system. This may work for some devices, but is useless for the most users due to Android system internal limitations (see [https://github.com/andstatus/andstatus/pull/49 the discussion]).
@@ -7,7 +7,7 @@ List of changes in the [https://play.google.com/store/apps/details?id=org.andsta
 # Added an option to change Connection timeout, which defaults to 30 seconds. (go to Settings->Syncing->Connection timeout) Increasing this value may improve connections with slow servers. See [https://github.com/andstatus/andstatus/issues/83 Issue #83].
 # Overflow button added to Action bars of Activities, which have Options menus.
 # BOOT_COMPLETED permission added in order to update a Widget after boot.
-# AndStatus cannot add new Twitter account for Android before 4.2 (before API 17). See [https://github.com/andstatus/andstatus/issues/92 Issue #92].
+# Due to incompatibility with changed Twitter site behavior, addition of new Twitter accounts is allowed only for Android v.4.2. and higher. You may workaround this using backup/restore. See [https://github.com/andstatus/andstatus/issues/92 Issue #92].
 
 == April 2014. v.8.4. (100) Public Timeline and Global Search ==
 # "Public" Timeline added to the list of available timelines. The latest messages from the Public Timeline may be fetched on demand for StatusNet-type microblogging systems via "Reload" context menu item. See [https://github.com/andstatus/andstatus/issues/73 Issue #73]. Public timeline is per a Microblogging system, not per an Account.
@@ -17,7 +17,7 @@ List of changes in the [https://play.google.com/store/apps/details?id=org.andsta
 # Smooth timeline scrolling. In the presence of background operations the Timeline is now operating smoothly and doesn't freeze. Potentially long operations moved to the background thread. See [https://github.com/andstatus/andstatus/issues/33 Issue #33] 
 # Spanish translation added, thanks to [https://identi.ca/susobaco Suso Comesaña].
 # Fixed "Preserve screen position after content update". As a Timeline is being updated in the background, new messages don't cause unexpected list scrolling any more. See [https://github.com/andstatus/andstatus/issues/7 Issue #7].
-# [https://loadaverage.org/ LoadAverage] and [http://status.vinilox.eu/ Vinilox] "GNU social" sites are preconfigured, in addition to [https://quitter.se/ Quitter].
+# [https://loadaverage.org/ Load Average] and [http://status.vinilox.eu/ Vinilox] "GNU social" sites are preconfigured, in addition to [https://quitter.se/ Quitter].
 
 == February 2014. v.7.1. (95) Design for the Novice ==
 # Getting started with AndStatus simplified, including creation of the first user account. See [https://github.com/andstatus/andstatus/issues/75 Issue #75]
