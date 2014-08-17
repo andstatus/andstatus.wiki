@@ -1,4 +1,15 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
+== August 2014. v.10.0. (105) Share message to another account and Open it on Internet ==
+This release brings a lot of long-awaited enhancements, see more on each in the linked discussions:
+#&quot;Share&quot; message action improved to allow message sharing from one account to another, including sharing between different Microblogging systems. When you &quot;Share&quot; a message from AndStatus to AndStatus (and the same when sharing to AndStatus from any other application...), Account selector opens. Shared "Subject" and "Text" are not blindly concatenated, as before: you will not have to delete duplicated text. See [https://github.com/andstatus/andstatus/issues/112 Issue #112].
+#&quot;Open on Internet&quot; message context menu item added. See [https://github.com/andstatus/andstatus/issues/97 Issue #97].
+#Added &quot;ENTER key sends message&quot; option (&quot;on&quot; by default to preserve existing behaviour). Setting it to &quot;off&quot; allows inserting newline in the message. In order to see these new lines in the messages, &quot;Allow HTML content&quot; option should be set for this Microblogging System.
+#Added &quot;Old messages first in Conversation view&quot; option allowing to reverse the order of messages in the Conversation view. See [https://github.com/andstatus/andstatus/issues/67 Issue #67].
+#Added &quot;Sync after message was sent&quot; option. See [https://github.com/andstatus/andstatus/issues/65 Issue #65].
+#&quot;Blog&quot; term changed to &quot;Post&quot; in all Microblogging systems except Twitter. See [https://github.com/andstatus/andstatus/issues/15 Issue #15].
+#Action icons updated with unified Android icons; German translation updated, thanks to [https://github.com/vinzv @vinzv]. Default avatars also updated, different for Dark and Light themes.
+#Spanish translation updated, thanks to [https://github.com/moshpirit @moshpirit].
+
 == July 2014. v.9.1. (104) Backup/Restore and Syncing indicator ==
 # Application data backup and restore implemented. Preferences, messages and accounts with their credentials are backed up. Avatars are not. See [https://github.com/andstatus/andstatus/issues/86 Issue #86]. This feature may be used in two ways: 
 ## Manual backup at any time to SD card (Settings->Storage->Backup application data) and manual restore after reinstall (Settings->Storage->Restore application data).
