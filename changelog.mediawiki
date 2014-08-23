@@ -1,4 +1,11 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
+== August 2014. v.10.1. (106) Mark replies to myself in Timeline. Twitter for old devices back again ==
+# Added &quot;Mark replies to myself in Timeline&quot; option allowing to easily see posts, which are most relevant for a User. See [https://github.com/andstatus/andstatus/issues/108 Issue #108].
+# Fixed incompatibility with changed Twitter site behavior. Addition of new Twitter accounts is allowed for all supported devices! See [https://github.com/andstatus/andstatus/issues/92 Issue #92].
+# In posts to Pump.io &quot;new lines&quot; (inserted e.g. by pressing ENTER key) are automatically translated to HTML line breaks, so resulted post has line breaks, as expected.
+# Pressing ENTER key while editing post inserts newline at the current position, not at the end as before.
+# HTML-formatted messages are shared both as HTML and as a plain text (according to Android docs).
+
 == August 2014. v.10.0. (105) Share message to another account and Open it on Internet ==
 This release brings a lot of long-awaited enhancements, see more on each in the linked discussions:
 #&quot;Share&quot; message action improved to allow message sharing from one account to another, including sharing between different Microblogging systems. When you &quot;Share&quot; a message from AndStatus to AndStatus (and the same when sharing to AndStatus from any other application...), Account selector opens. Shared "Subject" and "Text" are not blindly concatenated, as before: you will not have to delete duplicated text. See [https://github.com/andstatus/andstatus/issues/112 Issue #112].
