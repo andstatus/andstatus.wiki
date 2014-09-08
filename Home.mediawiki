@@ -14,7 +14,7 @@ Differentiating features of AndStatus:
 
 See the  [[changelog|Change Log]] for descriptions of all the features of AndStatus.
 
-[[screenshots/scr-timeline.png|height=400px|text=The Home Timeline|alt=The Home Timeline]] .
+[[screenshots/scr-timeline.png|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]] .
 [[screenshots/scr-manage-accounts.png|height=400px|alt=Managing and Syncing Accounts]] .
 [[screenshots/scr-contextmenu.png|height=400px|alt=Context Menu]] .
 [[screenshots/scr-conversation-tree-avatars.png|height=400px|alt=Conversation tree]]

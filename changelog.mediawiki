@@ -1,4 +1,12 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
+== September 2014. v.11.0. (107) Viewing attached images ==
+# Added an option to view attached images for all supported systems. Turn this option off in Menu-&gt;Settings-&gt;Appearance-&gt;&quot;Display attached images&quot;. See [https://github.com/andstatus/andstatus/issues/93 Issue #93]. An accompanying option added: Menu-&gt;Settings-&gt;Syncing-&gt;&quot;Download attachments over Wi-Fi only&quot; (&quot;on&quot; by default).
+# Added an option to set Default Account (account, which timeline is opened on application launch).
+# Added support for instances of Microblogging systems, which are located in a folder of the host (i.e. not in the root of the host). To configure such a system in AndStatus type full address (i.e. URL, including http...)  of the system into the "Host" field of the Microblogging system's editor. See [https://github.com/andstatus/andstatus/issues/116 Issue #116] with an example of connecting to SDF GNU Social site.
+# Global search is available from any timeline. Switch to Public timeline is automatic.
+# Fixed: User timeline worked correctly in Combined mode only.
+# Fixed: Cannot load next timeline page if previous position was stored when too few rows existed.
+
 == August 2014. v.10.1. (106) Mark replies to myself in Timeline. Twitter for old devices back again ==
 # Added &quot;Mark replies to myself in Timeline&quot; option allowing to easily see posts, which are most relevant for a User. See [https://github.com/andstatus/andstatus/issues/108 Issue #108].
 # Fixed incompatibility with changed Twitter site behavior. Addition of new Twitter accounts is allowed for all supported devices! See [https://github.com/andstatus/andstatus/issues/92 Issue #92].

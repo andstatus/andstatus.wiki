@@ -1,6 +1,8 @@
-This page describes how to build the AndStatus application using [https://github.com/andstatus/andstatus/blob/master/builder.sh the same Bash script] in Terminal IDE on an Android device and in Cygwin terminal on Windows.
+= This page describes how to build the AndStatus application =
+# Building AndStatus using [https://developer.android.com/sdk/installing/index.html?pkg=adt Eclipse ADT] is straightforward: just open the Eclipse project, located in the root folder of the repository. Please note that there is another project in the &quot;tests&quot; folder of the repository: it contains automatic tests, which ensure that the application works :-) 
+# Building AndStatus using [https://github.com/andstatus/andstatus/blob/master/builder.sh the same Bash script] in Terminal IDE on an Android device and in Cygwin terminal on Windows is described below.
 
-= Terminal IDE on an Android device =
+== 2.1. Terminal IDE on an Android device ==
 You can build the AndStatus application (and many other Android applications which use standard directories for files) directly on your Android device.
 
 Short scenario:
@@ -21,10 +23,10 @@ dalvikvm -Xmx100m ...
 ./builder.sh
 
 6. Voila! You have 'bin/signed.apk' ready to be tested. It is signed by TEST_KEY.
-If you need to sugn your application with your own keys (like I do in order to be able to develop and to test the same application on my Windows box and on Android device), sign the "bin/unsigned.apk" file with the "ZipSigner" Android application. See [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign “.apk” file on an Android Phone?]
+If you need to sugn your application with your own keys (like I do in order to be able to develop and to test the same application on my Windows box and on Android device), sign the "bin/unsigned.apk" file with the "ZipSigner" Android application. See [http://stackoverflow.com/questions/14018002/how-to-sign-apk-file-on-an-android-phone/15565685#15565685 How to sign â€œ.apkâ€� file on an Android Phone?]
 
 See comments in the builder.sh script: [https://github.com/andstatus/andstatus/blob/master/builder.sh builder.sh].
 
-= Cygwin Bash terminal on Windows 7=
+== 2.2. Cygwin Bash terminal on Windows 7==
 # Prepare environment variables, setting ("export") PATH to JDK
 # Create and place into path shell scripts for "aapt", "apkbuilder", "dx" and "signer". Actually these scripts forward the calls to the corresponding .exe and .bat files of the Android SDK for Windows. Please see examples of my scripts here: [https://code.google.com/p/andstatus/downloads/detail?name=BashHelperScripts.zip BashHelperScripts.zip]
