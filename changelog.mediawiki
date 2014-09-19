@@ -1,5 +1,5 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
-== September 2014. v.11.2. (109) Share images via AndStatus and attach images to posts ==
+== September 2014. v.11.2. (110) Share images via AndStatus and attach images to posts ==
 # Now you may share an image via AndStatus, add text and post it. You may also start writing a post as usual and attach an image later (this way you can attach an image to Reply). See [https://github.com/andstatus/andstatus/issues/93 Issue #93].
 # AndStatus icon redrawn.
 
