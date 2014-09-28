@@ -7,12 +7,13 @@ Differentiating features of AndStatus:
 * You don't need to be online even to post your updates: not sent posts are kept (in the "retry queue") even after reboot. They will be sent when your device is Online.
 * Convenient tree-like "Conversation view".
 * "Global search" allows searching public messages in all registered systems with one query.
-* Tweets/messages/user avatars are being synced in a background, when your device have a good connection.
+* Tweets/messages/avatars/attached images are being synced in a background, when your device have a good connection.
 * Cached data may be stored for years or for several days only - it's your choice. 
 * Easily backup and restore accounts and data between your devices.
 * Free and without ads, community supported.
 
-See the  [[changelog|Change Log]] for descriptions of all the features of AndStatus.
+See the  [[changelog|Change Log]] for descriptions of all the features of AndStatus. 
+You may also be interested in the [Statistics Statistics from Google Play]. 
 
 [[screenshots/scr-timeline.png|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]] .
 [[screenshots/scr-manage-accounts.png|height=400px|alt=Managing and Syncing Accounts]] .
