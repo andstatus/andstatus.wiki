@@ -13,7 +13,7 @@ Differentiating features of AndStatus:
 * Free and without ads, community supported.
 
 See the  [[changelog|Change Log]] for descriptions of all the features of AndStatus. 
-You may also be interested in the [Statistics Statistics from Google Play]. 
+You may also be interested in the [[Statistics|Statistics from Google Play]]. 
 
 [[screenshots/scr-timeline.png|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]] .
 [[screenshots/scr-manage-accounts.png|height=400px|alt=Managing and Syncing Accounts]] .
