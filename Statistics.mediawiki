@@ -1,11 +1,11 @@
-2014-09-28: As you may see at the screenshots below, during the last year Android 4.x audience of AndStatus increased by 4 times while Android 2.x audience increased by 30% only. Moreover, about the 75% of increase in a number of Android 4.x users is achieved by users of Android v.4.4 devices.
+2014-09-28: As you may see at the screenshots below, during the last year Android 4.x audience of AndStatus increased by 3 times while Android 2.x audience increased by 30% only. Moreover, about the 75% of increase in a number of Android 4.x users is achieved by users of Android v.4.4 devices.
 
-Please note that this statistics covers only Google Play users of AndStatus. Number of AndStatus installs via f-droid is approximately 3 times more than via Google Play, so I guess that number of current users is also three times more. f-droid downloading stats are available at [https://gitorious.org/f-droid/fdroiddata/source/stats/total_downloads_app_version.txt total_downloads_app_version.txt]
+Please note that this statistics covers only Google Play users of AndStatus. Number of AndStatus installs via f-droid is approximately 3 times more than via Google Play, so I guess that number of current users is about 4 times more. f-droid downloading stats are available at [https://gitorious.org/f-droid/fdroiddata/source/stats/total_downloads_app_version.txt total_downloads_app_version.txt]
 
 1. The screenshot below shows Current installs of AndStatus for the last year, the lower graph shows Android 4.x devices only.
 
 [[screenshots/current_installs_android4.png|text=Current installs for the last year, Android 4.x devices]]
 
-2. The screenshot below shows the same Current installs of AnsStatus for the last year, but the lower graph shows Android 2.x devices only.
+2. The screenshot below shows the same Current installs of AndStatus for the last year, but the lower graph shows Android 2.x devices only.
 
 [[screenshots/current_installs_android2.png|text=Current installs for the last year, Android 2.x devices]]
