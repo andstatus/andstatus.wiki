@@ -1,0 +1,8 @@
+== AndStatus Statistics ==
+2014-09-28: As you may see at the screenshots below, during the last year Android 4.x audience increased by 4 times while Android 2.x audience increased by 50% only.
+
+The first screenshot shows Current installs of AnsStatus for the last year, the lower graph shows Android 4.x devices only
+[[screenshots/current_installs_android4.png|height=901px|text=Current installs for the last year, Android 4.x devices]]
+
+The second screenshot shows Current installs of AnsStatus for the last year, the lower graph shows Android 2.x devices only
+[[screenshots/current_installs_android2.png|height=894px|text=Current installs for the last year, Android 2.x devices]]
