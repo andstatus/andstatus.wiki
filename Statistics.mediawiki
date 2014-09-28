@@ -2,7 +2,7 @@
 
 Please note that this statistics covers only Google Play users of AndStatus. Number of AndStatus installs via f-droid is approximately 3 times more than via Google Play, so I guess that number of current users is also three times more. f-droid downloading stats are available at [https://gitorious.org/f-droid/fdroiddata/source/stats/total_downloads_app_version.txt total_downloads_app_version.txt]
 
-1. The screenshot below shows Current installs of AnsStatus for the last year, the lower graph shows Android 4.x devices only.
+1. The screenshot below shows Current installs of AndStatus for the last year, the lower graph shows Android 4.x devices only.
 
 [[screenshots/current_installs_android4.png|text=Current installs for the last year, Android 4.x devices]]
 
