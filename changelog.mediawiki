@@ -1,4 +1,13 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
+
+== September 2014. v.12.0. (111) Don't merge Users with the same nicknames (StatusNet) ==
+# Fixed undesirable merge of Users with the same nicknames [StatusNet]. This is actual for the cases, 
+## When messages by users with the same nickname exist in one instance (e.g. when the users' profiles are at different servers).
+## When a User changes their nickname. This feature is implemented by comparing not Nicknames, as before, but WebFinger IDs of users. See [https://github.com/andstatus/andstatus/issues/125 Issue #125].
+# Added "How to show a User in a Timeline" option, allowing to choose, how you would like to see references to users in a Timeline. Available options are: username, @username, WebFingerID, Real Name and Real Name @username
+# Added "Display Microblogging system in a Timeline" option, suitable in a case you have in your timeline the same messages, received from different Microblogging systems.    
+# Fixed AndStatus launcher icon size based on info from [http://stackoverflow.com/questions/12768128/android-launcher-icon-size Android Launcher Icon Size].
+
 == September 2014. v.11.2. (110) Share images via AndStatus and attach images to posts ==
 # Now you may share an image via AndStatus, add text and post it. You may also start writing a post as usual and attach an image later (this way you can attach an image to Reply). See [https://github.com/andstatus/andstatus/issues/93 Issue #93].
 # AndStatus icon redrawn.
