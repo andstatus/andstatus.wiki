@@ -1,4 +1,4 @@
-AndStatus is a low traffic social networking client with tree-like threaded conversations. It supports multiple protocols, including [http://gnu.io/ GNU social] ([http://status.net/ StatusNet]), [http://twitter.com Twitter] and [http://pump.io Pump.io]. AndStatus combines your accounts from all networks into one Timeline and allows you reading and posting even while you are offline. 
+AndStatus is a low traffic social networking client with tree-like threaded conversations. It supports multiple protocols, including [http://gnu.io/ GNU social] ([http://status.net/ StatusNet], e.g. [https://quitter.se/ Quitter], [https://loadaverage.org/ LoadAverage], [https://status.vinilox.eu/ Vinilox], etc.), [http://twitter.com Twitter] and [http://pump.io Pump.io]. AndStatus combines your accounts from all networks into one Timeline and allows you reading and posting even while you are offline. 
 
 For Android v.2.2+ devices. Open Source License.
 
@@ -27,7 +27,7 @@ For the latest news on the project please follow [https://loadaverage.org/andsta
 
 AndStatus is an open project:
 * Open for user's ideas. Please share and discuss your ideas with community at the "[https://github.com/andstatus/andstatus/issues Issues]" page.
-* Multilingual. New translations and updates to existing translations are welcomed!
+* Multilingual. Crowdsourcing and collaborative localization project invites volunteer translators: [https://crowdin.com/project/andstatus AndStatus at Crowdin].
 * Open Source, open for contributing developers. If you are a Developer, AndStatus project will help you implementing your unique Social networking features, because you can build on working code supported by a suite of automated tests. The code is commented and has links to related information on Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling AndStatus.
 
 You may [http://yurivolkov.com/donate/index_en.html donate to AndStatus development] via its founder/lead developer.
