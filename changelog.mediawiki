@@ -1,5 +1,10 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
 
+== October 2014. v.13.0. (113) Migration to Android v.4.1 and the latest secure communication protocols ==
+# Dropped compatibility with Android before v.4.1. This made application look modern and familiar to Android users.
+# GNUsocial.de, Quitter.no, Quitter.is and GNUsocial.no added to the list of the preconfigured &quot;Microblogging systems&quot;. See [https://github.com/andstatus/andstatus/issues/121 Issue #121].
+# Added support for TLS 1.1 and TLS 1.2 secure protocols in order to support recently strengthened security at some servers. See [https://github.com/andstatus/andstatus/issues/136 Issue #136].
+
 == October 2014. v.12.1. (112) Don't sync 'Following' timeline automatically ==
 # The "Following" timeline excluded from the list of automatically synced timelines as this is actually a waste of time and traffic: the list of users "I'm following" changes far less often than new posts appear. See [https://github.com/andstatus/andstatus/issues/128 Issue #128]. Currently these timelines are synced automatically: Home, Mentions and Direct.
 # "Commands in the Queue" screen added (inside "Logging and debugging" settings group)  in order to help diagnose syncing problems. This screens is opened, when you tap Notification on the messages in the Queue.
