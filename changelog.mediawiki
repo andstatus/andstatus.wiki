@@ -1,6 +1,11 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
 
-== October 2014. v.13.0. (113) Migration to Android v.4.1 and the latest secure communication protocols ==
+== November 2014. v.13.2. (115) Debugging option allowing misconfigured SSL ==
+# Added an option to &quot;Allow misconfigured SSL&quot; connections (inside &quot;Logging and Debugging&quot;) to support those users, who cannot afford changing their providers or install a proper certificate to their site but still need SSL connection. Setting this option should be considered only as as a temporary measure. TLS and SNI protocols are not supported while this option is turned on. See [https://status.vinilox.eu/conversation/3020524 this discussion].
+# Error logging expanded in &quot;Settings-Logging and debugging-Commands in the queue&quot; view. Context menu added to Share and Resend command from the Queue.
+# Timeline loading time improved.
+
+== October 2014. v.13.1. (114) Migration to Android v.4.1 and the latest secure communication protocols ==
 # Dropped compatibility with Android before v.4.1. This made application look modern and familiar to Android users.
 # GNUsocial.de, Quitter.no, Quitter.is and GNUsocial.no added to the list of the preconfigured &quot;Microblogging systems&quot;. See [https://github.com/andstatus/andstatus/issues/121 Issue #121].
 # Added support for TLS 1.1 and TLS 1.2 secure protocols in order to support recently strengthened security at some servers. See [https://github.com/andstatus/andstatus/issues/136 Issue #136].
