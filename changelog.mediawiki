@@ -1,5 +1,10 @@
 List of changes in the [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play] releases of AndStatus
 
+== November 2014. v.13.3. (116) Navigation drawer added ==
+# Navigation drawer introduced to a Timeline view. Timeline type, &quot;combined&quot; and Account selections moved to it.
+# Fixed error posting with attachments for messages, which have non-latin characters. [https://github.com/andstatus/andstatus/issues/176 Issue #176].
+# Fixed security exception on Android 4.4 while sending attached image. In a case of such exception it is logged and may be seen in the &quot;Commands in the Queue&quot; list. [https://github.com/andstatus/andstatus/issues/127 Issue #127]. For debugging purposes &quot;Use KitKat media chooser&quot; option added (on by default).
+
 == November 2014. v.13.2. (115) Debugging option allowing misconfigured SSL ==
 # Added an option to &quot;Allow misconfigured SSL&quot; connections (inside &quot;Logging and Debugging&quot;) to support those users, who cannot afford changing their providers or install a proper certificate to their site but still need SSL connection. Setting this option should be considered only as as a temporary measure. TLS and SNI protocols are not supported while this option is turned on. See [https://status.vinilox.eu/conversation/3020524 this discussion].
 # Error logging expanded in &quot;Settings-Logging and debugging-Commands in the queue&quot; view. Context menu added to Share and Resend command from the Queue.
