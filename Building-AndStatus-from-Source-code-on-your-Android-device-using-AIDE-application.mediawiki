@@ -1,4 +1,3 @@
-Building #AndStatus from the Source code
 AIDE - free Android application - allows you building (and even developing...) #AndStatus from its publicly available Source code directly on your Android device. This way you may test not released yet features and learn how AndStatus works. 
 The whole process is very simple and takes several minutes
 # Install AIDE to your Android device from https://play.google.com/store/apps/details?id=com.aide.ui
