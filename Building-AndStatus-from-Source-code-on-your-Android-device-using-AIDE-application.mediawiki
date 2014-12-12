@@ -1,0 +1,11 @@
+Building #AndStatus from the Source code
+AIDE - free Android application - allows you building (and even developing...) #AndStatus from its publicly available Source code directly on your Android device. This way you may test not released yet features and learn how AndStatus works. 
+The whole process is very simple and takes several minutes
+# Install AIDE to your Android device from https://play.google.com/store/apps/details?id=com.aide.ui
+# Open AIDE, choose option "Code for Experts"
+# Open Files
+# Select "Git..." in the list of "files"
+# Clone #AndStatus code from this URL: https://github.com/andstatus/andstatus.git
+# Open the cloned project
+# Run it - at this step AndStatus is actually being built and installed on your device.
+Please see the screen recorded video here : http://hub.vinzv.de/owncloud/public.php?service=files&t=31b85fe949fed973513c1dd4d7b59f66 (Thanks to @vinzv https://gnusocial.de/vinzv for preparing it). See discussion on this here: https://status.vinilox.eu/conversation/3022684
