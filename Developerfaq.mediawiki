@@ -1,32 +1,31 @@
 Instructions for AndStatus project developers
-( TODO: Where to establish a forum for the community? )
+( TODO: Where to establish a forum for the Developers community? )
 ==Contribute to the AndStatus Project==
-Have you been thinking about coding your own features for AndStatus and want to know how best to proceed?
+Dis you think about coding your own features for AndStatus and wanted to know how to start?
 
 With a few easy steps you can start developing AndStatus features:
 
-===1. Install IDE of choice on your development device  ===
-==== Using Eclipse (on PC) ====
-Install [http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/heliosr Eclipse] 
-* Some general installation...
-* Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Eclipse Mylin Plugin using "Eclipse Mylyn to GitHub connector" . 
-==== Develop on Your Android device! ====
-Yes this is possible now, build process is automated. Read more at [[Building-the-Android-application-using-Bash-script|Building the Android application using Bash script]].
-===2. Download and install Android SDK=== 
-[http://developer.android.com/sdk/index.html Download Android SDK]
-===3. Check out the source===
-[https://github.com/andstatus/andstatus Check out the source]. Clone AndStatus _GIT_ repository ...
+===1. Install IDE of choice on your development device===
+==== On PC: Using Eclipse ====
+* Install [https://www.eclipse.org/downloads/packages/ Eclipse IDE for Java Developers] 
+* Install [http://developer.android.com/tools/help/adt.html Android Developer Tools]
+* Download and install Android SDK [http://developer.android.com/sdk/index.html Download Android SDK]
+* Check out the source [https://github.com/andstatus/andstatus Check out the source]. Clone AndStatus _GIT_ repository ...
+* Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Eclipse Mylin Plugin using "Eclipse Mylyn to GitHub connector". 
+==== Develop and test not yet released features on Your Android device! ====
+* The easy way: [[Building-AndStatus-from-Source-code-on-your-Android-device-using-AIDE-application|Build AndStatus using AIDE application]].
+* The terminal and script way. Read more at [[Building-the-Android-application-using-Bash-script|Building the Android application using Bash script]].
 
-===4. Configure your copy of the AntStatus project for OAuth===
-====4.1. Register your "AndStatus-yoursuffix" application====
+===2. (Optionally) Configure your copy of the AntStatus project for OAuth===
+====2.1. Register your "AndStatus-yoursuffix" application====
 Please see the screenshot below for the  settings of your application:
 
-[https://github.com/andstatus/andstatus/blob/master/res-src/AndStatus-yvolk_settings.png Screenshot of the sample AndStatus-yvolk Twitter application]
+[[screenshots/AndStatus-yvolk_settings.png|alt=Screenshot of the sample AndStatus-yvolk Twitter application]]
 
-====4.2. Insert your application's private keys to the project:====
-See "[https://github.com/andstatus/andstatus/blob/master/src/org/andstatus/app/net/OAuthKeys.java /src/org/andstatus/app/net/OAuthKeys.java]" file for more information.
+====2.2. Insert your application's private keys to the project:====
+See "[https://github.com/andstatus/andstatus/blob/master/app/src/org/andstatus/app/net/OAuthClientKeys.java /app/src/org/andstatus/app/net/OAuthClientKeys.java]" file for more information.
 
 ==Testing and Debugging==
-# Set the logging level of the whole application using the "Minimum logging level" option in the "Preferences".
+# Set the logging level of the whole application to VERBOSE using the "Minimum logging level" option in the "Preferences".
 # Use and enhance a suite of automated tests to help you debug your code and understand how the System works. The tests in this suite not only do Unit testing of components, but they also create AndStatus accounts locally, add messages to the database, open activities and press buttons on them. And of course, they check results. As a result, the Test suite is almost Integration test of all local components. Only connection to remote servers is not tested automatically. Test suite has its own Android project, located under [https://github.com/andstatus/andstatus/tree/master/tests "tests" directory].
 # Check and fix your code using modern tools of static code analysis. AndStatus has [https://github.com/andstatus/andstatus/blob/master/sonar-project.properties a configuration file] for launching [http://www.sonarqube.org/ SonarQube]
