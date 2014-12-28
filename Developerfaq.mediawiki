@@ -12,6 +12,7 @@ With a few easy steps you can start developing AndStatus features:
 * Download and install Android SDK [http://developer.android.com/sdk/index.html Download Android SDK]
 * Check out the source [https://github.com/andstatus/andstatus Check out the source]. Clone AndStatus _GIT_ repository ...
 * Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Eclipse Mylin Plugin using "Eclipse Mylyn to GitHub connector". 
+* [http://docs.sonarqube.org/display/SONAR/Installing+SonarQube+in+Eclipse Use SonarQube for static code analysis].
 ==== Develop and test not yet released features on Your Android device! ====
 * The easy way: [[Building-AndStatus-from-Source-code-on-your-Android-device-using-AIDE-application|Build AndStatus using AIDE application]].
 * The terminal and script way. Read more at [[Building-the-Android-application-using-Bash-script|Building the Android application using Bash script]].
