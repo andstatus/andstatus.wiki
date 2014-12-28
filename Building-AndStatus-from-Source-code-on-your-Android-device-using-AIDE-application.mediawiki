@@ -1,5 +1,14 @@
+== Tip before you started ==
+Building an Android application yourself supposes signing the newly built application package ( .apk file) with your own "keys". If you already have AndStatus installed on your device, it is signed with some other keys, so Android system will not allow you upgradings that old version with your new package. In order to preserve your AndStatus accounts and cached data please follow this procedure:
+
+# Backup #AndStatus using its own Settings->Storage->Backup feature. 
+# Uninstall old version signed with other keys. 
+# Install your own build (e.g. following the below "AIDE" instruction)
+# Restore backup from inside AndStatus ("Restore" button is on a first screen...)
+
+== AIDE ==
 AIDE - free Android application - allows you building (and even developing...) #AndStatus from its publicly available Source code directly on your Android device. This way you may test not released yet features and learn how AndStatus works. 
-The whole process is very simple and takes several minutes
+The whole process is very simple and takes several minutes:
 # Install AIDE to your Android device from https://play.google.com/store/apps/details?id=com.aide.ui
 # Open AIDE, choose option "Code for Experts"
 # Open Files
