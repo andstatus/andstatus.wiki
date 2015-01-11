@@ -1,5 +1,5 @@
 == Tip before you started ==
-Building an Android application yourself supposes signing the newly built application package ( .apk file) with your own "keys". If you already have AndStatus installed on your device, it is signed with some other keys, so Android system will not allow you upgradings that old version with your new package. In order to preserve your AndStatus accounts and cached data please follow this procedure:
+Building an Android application yourself supposes signing the newly built application package ( .apk file) with your own "keys". If you already have AndStatus installed on your device, it is signed with some other keys, so Android system will not allow you upgrading that old version with this new package. In order to preserve your AndStatus accounts and cached data please follow this procedure:
 
 # Backup #AndStatus using its own Settings->Storage->Backup feature. 
 # Uninstall old version signed with other keys. 
