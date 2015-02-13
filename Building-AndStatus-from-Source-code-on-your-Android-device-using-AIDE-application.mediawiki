@@ -4,7 +4,10 @@ Building an Android application yourself supposes signing the newly built applic
 # Backup #AndStatus using its own Settings->Storage->Backup feature. 
 # Uninstall old version signed with other keys. 
 # Install your own build (e.g. following the below "AIDE" instruction)
-# Restore backup from inside AndStatus ("Restore" button is on a first screen...)
+# Restore backup from inside AndStatus ("Restore" button is on a first screen...).
+
+There is one catch here though: AndStatus cannot restore from previous "Database version", i.e. it cannot properly upgrade backup during restore. So you should install and launch the same AndStatus version first. And restore a Backup with it. And only after this install current AndStatus version. This time upgrade will succeed and you will have all messages and accounts restored.
+As a tip for AIDE, which has very limited GIT features: switch to "flattr-like-icons" first and install from that branch. Then switch back to master, checkout and build its latest commit.
 
 == AIDE ==
 AIDE - free Android application - allows you building (and even developing...) #AndStatus from its publicly available Source code directly on your Android device. This way you may test not released yet features and learn how AndStatus works. 
