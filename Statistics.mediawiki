@@ -1,4 +1,10 @@
-2014-09-28: As you may see at the screenshots below, during the last year Android 4.x audience of AndStatus increased by 3 times while Android 2.x audience increased by 30% only. Moreover, about the 75% of increase in a number of Android 4.x users is achieved by users of Android v.4.4 devices.
+=== 2015-02-19 ===
+Interesting observation of the time, when number of German and US users started to grow: AndStatus v.14.0 (117) ""Everything" timeline and Fullscreen image view".
+
+[[screenshots/2015_02_current_installs_by_country.png|text=Lower diagram is for German (blue) and US (orange) installs]]
+
+=== 2014-09-28 ===
+As you may see at the screenshots below, during the last year Android 4.x audience of AndStatus increased by 3 times while Android 2.x audience increased by 30% only. Moreover, about the 75% of increase in a number of Android 4.x users is achieved by users of Android v.4.4 devices.
 
 Please note that this statistics covers only Google Play users of AndStatus. Number of AndStatus installs via f-droid is approximately 3 times more than via Google Play, so I guess that total number of current users is about 4 times more. f-droid downloading stats are available at [https://gitorious.org/f-droid/fdroiddata/source/stats/total_downloads_app_version.txt total_downloads_app_version.txt]
 
