@@ -1,5 +1,5 @@
 === 2015-02-19 ===
-Interesting observation of the time, when number of German and US users started to grow: AndStatus v.14.0 (117) ""Everything" timeline and Fullscreen image view".
+Interesting observation of the time, when number of German (blue) and US (orange) users started to grow: AndStatus v.14.0 (117) ""Everything" timeline and Fullscreen image view".
 
 [[screenshots/2015_02_current_installs_by_country.png|text=Lower diagram is for German (blue) and US (orange) installs]]
 
