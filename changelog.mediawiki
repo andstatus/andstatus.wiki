@@ -1,2 +1,2 @@
 The AndStatus Change Log is here: [http://andstatus.org/changelog.html Change Log].
-It was moved from the Wiki to avoid a need creating the same documentation in several formats.
+It was moved from the Wiki to avoid a need to create the same documentation in several formats.
