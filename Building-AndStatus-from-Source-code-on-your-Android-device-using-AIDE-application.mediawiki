@@ -1,3 +1,8 @@
+== Introduction ==
+"AIDE" is a free Android application (which has paid additions not covered here...). It allows you to build AndStatus from its publicly available Source code directly on your Android device (and maybe even to play with a code a bit...). 
+
+The below instruction will allow you to test not released yet features and learn how AndStatus works. 
+
 == Tip before you started ==
 Building an Android application yourself supposes signing the newly built application package ( .apk file) with your own "keys". If you already have AndStatus installed on your device, it is signed with some other keys, so Android system will not allow you upgrading that old version with this new package. In order to preserve your AndStatus accounts and cached data please follow this procedure:
 
@@ -9,16 +14,15 @@ Building an Android application yourself supposes signing the newly built applic
 There is one catch here though: AndStatus cannot restore from previous "Database version", i.e. it cannot properly upgrade backup during restore. So you should install and launch the same AndStatus version first. And restore a Backup with it. And only after this install current AndStatus version. This time upgrade will succeed and you will have all messages and accounts restored.
 As a tip for AIDE, which has very limited GIT features: switch to "flattr-like-icons" first and install from that branch. Then switch back to master, checkout and build its latest commit.
 
-== AIDE ==
-AIDE - free Android application - allows you building (and even developing...) #AndStatus from its publicly available Source code directly on your Android device. This way you may test not released yet features and learn how AndStatus works. 
+== How to build and run AndStatus ==
 The whole process is very simple and takes several minutes:
 # Install AIDE to your Android device from https://play.google.com/store/apps/details?id=com.aide.ui
 # Open AIDE, choose option "Code for Experts"
 # Open Files
 # Select "Git..." in the list of "files"
 # Clone #AndStatus code from this URL: https://github.com/andstatus/andstatus.git
-# Go inside a folder with the cloned repository, then into "app" folder inside it.
-# Open the cloned project.
-# Run it - at this step AndStatus is actually being built and installed on your device.
+# Go inside a folder with the cloned repository, then go into "app" folder inside it.
+# Open the cloned project using "Open this Android App Project" line, which appears in the list of "files"
+# Run it pressing "Play" button. At this step AndStatus is actually being built and installed on your device.
 Please see the screen recorded video here : http://hub.vinzv.de/owncloud/public.php?service=files&t=31b85fe949fed973513c1dd4d7b59f66 (Thanks to @vinzv https://gnusocial.de/vinzv for preparing it).
 See discussion on this here: https://status.vinilox.eu/conversation/3022684
