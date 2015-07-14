@@ -24,7 +24,7 @@ Please see the screenshot below for the  settings of your application:
 [[screenshots/AndStatus-yvolk_settings.png|alt=Screenshot of the sample AndStatus-yvolk Twitter application]]
 
 ====2.2. Insert your application's private keys to the project:====
-See "[https://github.com/andstatus/andstatus/blob/master/app/src/org/andstatus/app/net/OAuthClientKeys.java /app/src/org/andstatus/app/net/OAuthClientKeys.java]" file for more information.
+See "[https://github.com/andstatus/andstatus/blob/master/app/src/main/java/org/andstatus/app/net/http/OAuthClientKeys.java]" file for more information.
 
 ==Testing and Debugging==
 # Set the logging level of the whole application to VERBOSE using the "Minimum logging level" option in the "Preferences".
