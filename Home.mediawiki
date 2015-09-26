@@ -9,14 +9,14 @@ and it allows you to read and post even when you are offline.
 For Android OS version 4.1 or more. Free/Libre and Open Source License.
 
 Differentiating features of AndStatus:
-1. Many accounts in different Social networks. You may have several accounts in each, write/reply as any "You" and share between accounts and systems.
-2. You don't need to be online even to post your updates: unsent posts are kept even after reboot. They will be sent when your device is Online.
-3. Convenient tree-like "Conversation view".
-4. "Global search" allows to search public messages in all registered systems with one query.
-5. Tweets/messages/avatars/attached images are being synced in a background, when your device has a good connection.
-6. Cached data may be stored for years or for several days only - it's your choice.
-7. Easily backup and restore accounts and data between your devices.
-8. Free and without ads, community supported.
+# Many accounts in different Social networks. You may have several accounts in each, write/reply as any "You" and share between accounts and systems.
+# You don't need to be online even to post your updates: unsent posts are kept even after reboot. They will be sent when your device is Online.
+# Convenient tree-like "Conversation view".
+# "Global search" allows to search public messages in all registered systems with one query.
+# Tweets/messages/avatars/attached images are being synced in a background, when your device has a good connection.
+# Cached data may be stored for years or for several days only - it's your choice.
+# Easily backup and restore accounts and data between your devices.
+# Free and without ads, community supported.
 
 See [http://andstatus.org/changelog.html Change Log] for descriptions of all features of AndStatus and their discussion.
 You may be also interested in the [[Statistics|Statistics from Google Play]].
