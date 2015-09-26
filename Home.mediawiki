@@ -1,4 +1,8 @@
-AndStatus is a low traffic social networking client with tree-like threaded conversations. It supports multiple protocols, including [http://gnu.io/social GNU social] ([http://status.net/ StatusNet], e.g. [https://quitter.se/ Quitter.se], [https://loadaverage.org/ LoadAverage], [https://status.vinilox.eu/ Vinilox], etc.), [https://twitter.com Twitter] and [http://pump.io Pump.io]. AndStatus combines your accounts from all networks into one Timeline and allows you to read and post even while you are offline. 
+AndStatus is a low traffic social networking client with tree-like threaded conversations. It supports multiple protocols,
+including [http://gnu.io/social GNU social] ([http://status.net/ StatusNet], e.g. [https://quitter.se/ Quitter.se],
+[https://loadaverage.org/ LoadAverage], [https://status.vinilox.eu/ Vinilox], etc.), [https://twitter.com Twitter]
+and [http://pump.io Pump.io].
+AndStatus can combine your accounts from all networks into one Timeline, and it allows you to read and post even when you are offline.
 
 For Android OS version 4.1 or more. Free/Libre and Open Source License.
 
@@ -16,7 +20,7 @@ See the  [http://andstatus.org/changelog.html Change Log] for descriptions of al
 You may also be interested in the [[Statistics|Statistics from Google Play]]. 
 
 [[screenshots/scr-timeline.png|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]] .
-[[screenshots/scr-manage-accounts.png|height=400px|alt=Managing and Syncing Accounts]] .
+[[screenshots/scr-message-editor.png|height=400px|alt=Message Editor]] .
 [[screenshots/scr-contextmenu.png|height=400px|alt=Context Menu]] .
 [[screenshots/scr-conversation-tree-avatars.png|height=400px|alt=Conversation tree]]
 
