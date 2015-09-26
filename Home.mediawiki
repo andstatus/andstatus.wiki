@@ -18,8 +18,8 @@ Differentiating features of AndStatus:
 7. Easily backup and restore accounts and data between your devices.
 8. Free and without ads, community supported.
 
-See the  [http://andstatus.org/changelog.html Change Log] for descriptions of all the features of AndStatus. 
-You may also be interested in the [[Statistics|Statistics from Google Play]]. 
+See [http://andstatus.org/changelog.html Change Log] for descriptions of all features of AndStatus and their discussion.
+You may be also interested in the [[Statistics|Statistics from Google Play]].
 
 [[screenshots/scr-timeline.png|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]] .
 [[screenshots/scr-message-editor.png|height=400px|alt=Message Editor]] .
@@ -29,11 +29,13 @@ You may also be interested in the [[Statistics|Statistics from Google Play]].
 Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play]. Other options:
 [https://f-droid.org/repository/browse/?fdid=org.andstatus.app F-Droid Open Source Repository] distributes this application also, but with it's own signature. 
 
-For the latest news on the project please follow [https://loadaverage.org/andstatus @AndStatus@loadaverage.org] at LoadAverage, [https://twitter.com/AndStatus1 @AndStatus1] at Twitter or [http://identi.ca/andstatus @AndStatus@identi.ca] at Pump.io.
+For the latest news on the project please follow [https://loadaverage.org/andstatus @AndStatus@loadaverage.org] at LoadAverage,
+[https://twitter.com/AndStatus1 @AndStatus1] at Twitter
+or [http://identi.ca/andstatus @AndStatus@identi.ca] at Pump.io.
 
 AndStatus is an open project:
 * Open for user's ideas, problems and questions. Please start from searching known problems, solutions and ideas at the "[https://github.com/andstatus/andstatus/issues Issues]" page. Take part in discussions there. If nothing relevant was found, raise your "issue" sharing with the AndStatus community your idea, question or a problem (providing as much details as possible in order to understand and reproduce the problem).
 * Multilingual. Crowdsourcing and collaborative localization project invites volunteer translators: [https://crowdin.com/project/andstatus AndStatus at Crowdin].
-* Open Source, open for contributing developers. If you are a Developer, AndStatus project will help you implementing your unique Social networking features, because you can build on working code supported by a suite of automated tests. The code is commented and has links to related information on Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling AndStatus.
+* Open Source, open for contributing developers. If you are a Developer, AndStatus project will help you to implement your unique Social networking features, because you can build on working code supported by a suite of automated tests. The code is commented and has links to related information on Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling AndStatus.
 
 You may [http://yurivolkov.com/donate/index_en.html donate to AndStatus development] via its founder/lead developer.
