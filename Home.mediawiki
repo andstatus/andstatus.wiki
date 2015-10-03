@@ -34,7 +34,8 @@ For the latest news on the project please follow [https://loadaverage.org/andsta
 or [http://identi.ca/andstatus @AndStatus@identi.ca] at Pump.io.
 
 AndStatus is an open project:
-* Open for user's ideas, problems and questions. Please start from searching known problems, solutions and ideas at the "[https://github.com/andstatus/andstatus/issues Issues]" page. Take part in discussions there. If nothing relevant was found, raise your "issue" sharing with the AndStatus community your idea, question or a problem (providing as much details as possible in order to understand and reproduce the problem).
+* Open for user's ideas, problems and questions. Please start from searching at the "[https://github.com/andstatus/andstatus/issues Issues]" page. Take part in discussions there. If nothing relevant was found, raise your "issue" sharing with the AndStatus community your idea, question or a problem (providing as much details as possible in order to understand and reproduce the problem).
+* Open Beta Testing channel invites volunteer testers. Please opt in [https://play.google.com/apps/testing/org.andstatus.app at Google Play] and start to receive both Beta and Production releases the usual way. You can opt out at any time.
 * Multilingual. Crowdsourcing and collaborative localization project invites volunteer translators: [https://crowdin.com/project/andstatus AndStatus at Crowdin].
 * Open Source, open for contributing developers. If you are a Developer, AndStatus project will help you to implement your unique Social networking features, because you can build on working code supported by a suite of automated tests. The code is commented and has links to related information on Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling AndStatus.
 
