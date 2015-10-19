@@ -26,3 +26,6 @@ The whole process is very simple and takes several minutes:
 # Run it pressing "Play" button. At this step AndStatus is actually being built and installed on your device.
 Please see the screen recorded video here : http://hub.vinzv.de/owncloud/public.php?service=files&t=31b85fe949fed973513c1dd4d7b59f66 (Thanks to @vinzv https://gnusocial.de/vinzv for preparing it).
 See discussion on this here: https://status.vinilox.eu/conversation/3022684
+
+
+If you are getting compilation errors, please read this discussion: https://github.com/andstatus/andstatus/issues/277
