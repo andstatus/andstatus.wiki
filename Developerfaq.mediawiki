@@ -6,16 +6,15 @@ Dis you think about coding your own features for AndStatus and wanted to know ho
 With a few easy steps you can start developing AndStatus features:
 
 ===1. Install IDE of choice on your development device===
-==== On PC: Using Eclipse ====
-* Install [https://www.eclipse.org/downloads/packages/ Eclipse IDE for Java Developers] 
-* Install [http://developer.android.com/tools/help/adt.html Android Developer Tools]
-* Download and install Android SDK [http://developer.android.com/sdk/index.html Download Android SDK]
-* Check out the source [https://github.com/andstatus/andstatus Check out the source]. Clone AndStatus _GIT_ repository ...
-* Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Eclipse Mylin Plugin using "Eclipse Mylyn to GitHub connector". 
+==== On PC: Using Android Studio ====
+* Install [http://www.oracle.com/technetwork/java/javase/downloads/index.html Java SE JDK v.1.8]
+* Install [https://git-scm.com/ GIT] to be able to checkout the Source code from AndStatus repository 
+* Install [http://developer.android.com/sdk/index.html Android Studio bundle]
+* Check out the source [https://github.com/andstatus/andstatus Check out the source] or clone AndStatus _GIT_ repository ...
+* Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Android Studio . 
 * [http://docs.sonarqube.org/display/SONAR/Installing+SonarQube+in+Eclipse Use SonarQube for static code analysis].
 ==== Develop and test not yet released features on Your Android device! ====
 * The easy way: [[Building-AndStatus-from-Source-code-on-your-Android-device-using-AIDE-application|Build AndStatus using AIDE application]].
-* The terminal and script way. Read more at [[Building-the-Android-application-using-Bash-script|Building the Android application using Bash script]].
 
 ===2. (Optionally) Configure your copy of the AntStatus project for OAuth===
 ====2.1. Register your "AndStatus-yoursuffix" application====
