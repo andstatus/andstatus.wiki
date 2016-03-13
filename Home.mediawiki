@@ -29,6 +29,11 @@ You may be also interested in the [[Statistics|Statistics from Google Play]].
 Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play]. Other options:
 [https://f-droid.org/repository/browse/?fdid=org.andstatus.app F-Droid Open Source Repository] distributes this application also, but with it's own signature. 
 
+{|
+| [[images/get-it-on-google-play.png|link=https://play.google.com/store/apps/details?id=org.andstatus.app|Get it on Google Play]]
+| [[images/get-it-on-fdroid.png|link=https://f-droid.org/repository/browse/?fdid=org.andstatus.app|Get it on F-Droid]]
+|}
+
 For the latest news on the project please follow [https://loadaverage.org/andstatus @AndStatus@loadaverage.org] at LoadAverage,
 [https://twitter.com/AndStatus1 @AndStatus1] at Twitter
 or [http://identi.ca/andstatus @AndStatus@identi.ca] at Pump.io.
