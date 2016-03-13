@@ -26,14 +26,6 @@ You may be also interested in the [[Statistics|Statistics from Google Play]].
 [[screenshots/scr-contextmenu.jpg|height=400px|alt=Context Menu]] .
 [[screenshots/scr-conversation-tree-avatars.jpg|height=400px|alt=Conversation tree]]
 
-Download AndStatus from [https://play.google.com/store/apps/details?id=org.andstatus.app Google Play]. Other options:
-[https://f-droid.org/repository/browse/?fdid=org.andstatus.app F-Droid Open Source Repository] distributes this application also, but with it's own signature. 
-
-{|
-| [[images/get-it-on-google-play.png|link=https://play.google.com/store/apps/details?id=org.andstatus.app|Get it on Google Play]]
-| [[images/get-it-on-fdroid.png|link=https://f-droid.org/repository/browse/?fdid=org.andstatus.app|Get it on F-Droid]]
-|}
-
 For the latest news on the project please follow [https://loadaverage.org/andstatus @AndStatus@loadaverage.org] at LoadAverage,
 [https://twitter.com/AndStatus1 @AndStatus1] at Twitter
 or [http://identi.ca/andstatus @AndStatus@identi.ca] at Pump.io.
@@ -43,5 +35,10 @@ AndStatus is an open project:
 * Open Beta Testing channel invites volunteer testers. Please opt in [https://play.google.com/apps/testing/org.andstatus.app at Google Play] and start to receive both Beta and Production releases the usual way. You can opt out at any time.
 * Multilingual. Crowdsourcing and collaborative localization project invites volunteer translators: [https://crowdin.com/project/andstatus AndStatus at Crowdin].
 * Open Source, open for contributing developers. If you are a Developer, AndStatus project will help you to implement your unique Social networking features, because you can build on working code supported by a suite of automated tests. The code is commented and has links to related information on Internet. Please read the [[developerfaq|Developer FAQ]] page for more info on compiling AndStatus.
+
+{|
+|[https://play.google.com/store/apps/details?id=org.andstatus.app [[images/get-it-on-google-play.png|alt=Get it on Google Play]]]
+|[https://f-droid.org/repository/browse/?fdid=org.andstatus.app [[images/get-it-on-fdroid.png|alt=Get it on F-Droid]]]
+|}
 
 You may [http://yurivolkov.com/donate/index_en.html donate to AndStatus development] via its founder/lead developer.
