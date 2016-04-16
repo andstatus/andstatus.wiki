@@ -22,11 +22,11 @@ Differentiating features of AndStatus:
 See [http://andstatus.org/changelog.html Change Log] for descriptions of all features of AndStatus and their discussion.
 You may be also interested in the [[Statistics|Statistics from Google Play]].
 
-[[screenshots/scr-timeline.jpg|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]]
+[[screenshots/scr-timeline.png|height=400px|text=The Home Timeline with an image attached|alt=The Home Timeline with an image attached]]
 [[images/5x5.png]]
 [[screenshots/scr-message-editor.jpg|height=400px|alt=Message Editor]]
 [[images/5x5.png]]
-[[screenshots/scr-contextmenu.jpg|height=400px|alt=Context Menu]]
+[[screenshots/scr-contextmenu.png|height=400px|alt=Context Menu]]
 [[images/5x5.png]]
 [[screenshots/scr-conversation-tree-avatars.jpg|height=400px|alt=Conversation tree]]
 
