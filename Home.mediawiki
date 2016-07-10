@@ -19,7 +19,7 @@ Differentiating features of AndStatus:
 # Backup and restore accounts and messages between your devices. Own your data!
 # Free and without ads, community supported.
 
-Read the [[FAQ]] to help you find information, which is not present on this page.
+Read the [[FAQ]] to help you find information that is not present on this page.
 
 See [http://andstatus.org/changelog.html Change Log] for descriptions of all features of AndStatus and their discussion.
 You may be also interested in the [[Statistics|Statistics from Google Play]].
@@ -47,4 +47,4 @@ AndStatus is an open project:
 |[https://f-droid.org/repository/browse/?fdid=org.andstatus.app [[images/get-it-on-fdroid.png|alt=Get it on F-Droid]]]
 |}
 
-You may [http://yurivolkov.com/donate/index_en.html donate to AndStatus development] via its founder/lead developer.
+You may [http://andstatus.org/donate.html donate to AndStatus development] via its founder/lead developer.
