@@ -19,6 +19,8 @@ Differentiating features of AndStatus:
 # Backup and restore accounts and messages between your devices. Own your data!
 # Free and without ads, community supported.
 
+Read the [[FAQ]] to help you find information, which is not present on this page.
+
 See [http://andstatus.org/changelog.html Change Log] for descriptions of all features of AndStatus and their discussion.
 You may be also interested in the [[Statistics|Statistics from Google Play]].
 
