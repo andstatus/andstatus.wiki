@@ -1,6 +1,6 @@
 > This is a work in progress project to make a AndStatus manual: our community can add to it.
-> @yvolk is the founder/lead developer, http://andstatus.org/
 
+@yvolk is the founder/lead developer, http://andstatus.org/
 
 
 # Introduction
