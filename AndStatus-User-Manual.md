@@ -1,6 +1,7 @@
-This is a work in progress project to make a AndStatus manual: our community can add to it.
+> This is a work in progress project to make a AndStatus manual: our community can add to it.
+> @yvolk is the founder/lead developer, http://andstatus.org/
 
-> pulled from AndStatus User Guide v.2, 2015-08-16
+
 
 # Introduction
 
@@ -119,3 +120,5 @@ Please note that pump.io system doesn't support Global search yet.
 1\. Global search by a word or a phrase is initiated using its "Global search" item on an "Action bar".
 
 2\. Another way to search globally for messages by an Author or a Sender of the selected message is to select "Messages by UserName" from a Context menu of this message.
+
+> pulled from AndStatus User Guide v.2, 2015-08-16
