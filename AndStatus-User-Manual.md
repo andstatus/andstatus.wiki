@@ -1,1 +1,1 @@
-**# AndStatus User Manual**
+# AndStatus User Manual
