@@ -1,5 +1,6 @@
-# AndStatus User Manual
+This is a work in progress project to make a AndStatus manual: our community can add to it.
 
+> pulled from AndStatus User Guide v.2, 2015-08-16
 
 # Introduction
 
