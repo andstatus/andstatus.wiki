@@ -23,9 +23,9 @@ You can start by deciding what part of AndStatus you want to tackle. If its a ne
 
 
 
-<a name="toc">Table of contents</a> 
+# <a name="toc">Table of contents</a> 
 
-<a name="topics">Topics</a>
+# <a name="topics">Topics</a>
 
 
 
