@@ -51,7 +51,8 @@ _result:_
 -9.2.5 Background color for the Dark/Light theme  
 -9.2.6 Size  
 -9.2.7 Rounded avatars  
-***
+
+* * * 
 
 # <a name="topics">Topics</a>
 
