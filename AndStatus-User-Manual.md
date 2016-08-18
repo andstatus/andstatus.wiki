@@ -34,17 +34,17 @@ _result:_
 ***
 # <a name="toc">Table of contents</a> 
 
-1. Getting started
-2. AndStatus basics
-3. Sending and replying
-4. Attached images: sending and showing
-5. Direct (private) messages
-6. Mentions
-7. Search (local search)
+1. Getting started  
+2. AndStatus basics  
+3. Sending and replying  
+4. Attached images: sending and showing  
+5. Direct (private) messages  
+6. Mentions  
+7. Search (local search)  
 8. Global search
-9. Settings
-9.1 Accounts
-9.2 Appearance
+9. Settings  
+9.1 Accounts  
+9.2 Appearance  
 
 ***
 
