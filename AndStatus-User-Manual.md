@@ -179,4 +179,18 @@ Please note that pump.io system doesn't support Global search yet.
 three dots icon > settings > Appearance > Color Theme to change  
 
 
+# 9\. Settings
+
+## [](https://github.com/andstatus/andstatus/wiki/AndStatus-User-Manual#91-accounts)9.1\. Accounts
+
+## [](https://github.com/andstatus/andstatus/wiki/AndStatus-User-Manual#92-appearance)9.2\. Appearance
+
+### Application language
+
+### Color Theme
+
+Three dots icon > settings > Appearance > Select a Color Theme: Dark / Light / Device default
+
+
+
 ***
