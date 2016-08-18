@@ -169,6 +169,14 @@ Please note that pump.io system doesn't support Global search yet.
 
 2\. Another way to search globally for messages by an Author or a Sender of the selected message is to select "Messages by UserName" from a Context menu of this message.
 
-> pulled from AndStatus User Guide v.2, 2015-08-16
+# 9\. Settings
+
+## 9.1\. Accounts
+
+## 9.2\. Appearance
+
+
+three dots icon > settings > Appearance > Color Theme to change  
+
 
 ***
