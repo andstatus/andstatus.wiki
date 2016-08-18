@@ -43,8 +43,9 @@ Frequently Asked Questions:
 > general info: https://guides.github.com/features/mastering-markdown/   
 
 - How do you add images to the manual?
-> Use http://imgur.com/ then add the image url that way
+> Use http://imgur.com/ then add the image url that way  
 > `example url that works looks like this: http://i.imgur.com/qr4oV9I.png`
+
 * * *
 
 
