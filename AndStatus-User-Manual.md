@@ -2,6 +2,8 @@
 
 @yvolk is the founder/lead developer, http://andstatus.org/
 
+[tag1][tag2][tag3]
+
 
 # Introduction
 
