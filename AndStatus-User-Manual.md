@@ -29,7 +29,22 @@ _result:_
   three dots icon > settings > Appearance > Color Theme to change  
   * * *
 
-***
+* * *
+
+Frequently Asked Questions:
+- Why the hell would you even make this? The wiki is useless for making a functional manual?
+> The search feature of Github is a real powerhouse and using tags, good descriptors, etc. will make this manual useful.
+
+- I have trouble with the Github Markdown?
+> Here are some useful tools to tackle Githubs code:
+> from word to html: http://wordtohtml.net/
+> from html to GitHub Flavored Markdown: http://domchristie.github.io/to-markdown/
+> general info: https://guides.github.com/features/mastering-markdown/ 
+
+* * *
+
+
+
 # <a name="toc">Table of contents</a> 
 >End a line with two or more spaces!
 
