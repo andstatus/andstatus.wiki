@@ -23,7 +23,7 @@ You can start by deciding what part of AndStatus you want to tackle. If its a ne
   * * *
 ```
 
-  _result:_ 
+_result:_ 
 
   * * *
   How do I change the colors in AndStatus  
