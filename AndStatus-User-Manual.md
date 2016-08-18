@@ -31,7 +31,7 @@ _result:_
 
 * * *
 
-Frequently Asked Questions:
+## Frequently Asked Questions:
 - Why the hell would you even make this? The wiki is useless for making a functional manual?
 > The search feature of Github is a real powerhouse and using tags, good descriptors, etc. will make this manual useful.
 > ![Andstatus search](http://i.imgur.com/qr4oV9I.png)
