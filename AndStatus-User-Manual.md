@@ -32,12 +32,13 @@ _result:_
 * * *
 
 ## Frequently Asked Questions:
-- Why the hell would you even make this? The wiki is useless for making a functional manual?
-> The search feature of Github is a real powerhouse and using tags, good descriptors, etc. will make this manual useful.
-> ![Andstatus search](http://i.imgur.com/qr4oV9I.png)
-
 - I want to help but I'm not bothering with github.
 > Send your contribution to bulletbites@gmail.com. I'll put it on github. 
+
+- Why the hell would you even make this? The wiki is useless for making a functional manual?
+> ![Andstatus search](http://i.imgur.com/qr4oV9I.png)
+> The search feature of Github is a real powerhouse and using tags, good descriptors, etc. will make this manual useful.
+> In time the manual will be optimized and probably a pdf document btw.
 
 - I have trouble with the Github Markdown? Any tools?
 > Here are some useful tools to tackle Githubs code:  
