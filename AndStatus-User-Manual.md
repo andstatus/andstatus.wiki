@@ -15,7 +15,7 @@ You can start by deciding what part of AndStatus you want to tackle. If its a ne
 _example:_
 ```
   * * *
-  How do I change the colors in AndStatus    
+  _How do I change the colors in AndStatus_    
   three dots icon > settings > Appearance > Color Theme to change     
   tags: settings,colors,appearance,changing colors,look    
  
@@ -24,7 +24,7 @@ _example:_
 _result:_ 
 
   * * *
-  How do I change the colors in AndStatus    
+  _How do I change the colors in AndStatus_    
   three dots icon > settings > Appearance > Color Theme to change     
   tags: settings,colors,appearance,changing colors,look    
   * * *
@@ -224,7 +224,7 @@ three dots icon > settings > Appearance > Color Theme to change
 ### Color Theme
 
 * * *
-  How do I change the colors in AndStatus    
+  _How do I change the colors in AndStatus_    
   three dots icon > settings > Appearance > Color Theme to change     
   tags: settings,colors,appearance,changing colors,look    
 
