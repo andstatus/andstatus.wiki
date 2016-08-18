@@ -44,13 +44,13 @@ _result:_
 9. Settings  
 9.1 Accounts  
 9.2 Appearance  
-9.2.1. Application language
-9.2.2. Color Theme
-9.2.3. Action bar background color
-9.2.4. Action bar text and icon color
-9.2.5. Background color for the Dark/Light theme
-9.2.6. Size
-9.2.7. Rounded avatars
+-9.2.1 Application language
+-9.2.2 Color Theme
+-9.2.3 Action bar background color
+-9.2.4 Action bar text and icon color
+-9.2.5 Background color for the Dark/Light theme
+-9.2.6 Size
+-9.2.7 Rounded avatars
 ***
 
 # <a name="topics">Topics</a>
