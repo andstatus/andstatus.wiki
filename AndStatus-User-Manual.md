@@ -21,6 +21,13 @@ You can start by deciding what part of AndStatus you want to tackle. If its a ne
 ` three dots icon > settings > Appearance > Color Theme to change`
 ` * * *`
 
+' example: 
+
+ * * *
+ How do I change the colors in AndStatus
+ [settings][colors][appearance][changing colors][look]
+ three dots icon > settings > Appearance > Color Theme to change
+ * * *'
 
 
 # <a name="toc">Table of contents</a> 
