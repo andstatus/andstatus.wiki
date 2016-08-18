@@ -34,7 +34,7 @@ _result:_
 Frequently Asked Questions:
 - Why the hell would you even make this? The wiki is useless for making a functional manual?
 > The search feature of Github is a real powerhouse and using tags, good descriptors, etc. will make this manual useful.
-> ![Andstatus search](http://imgur.com/a/ur0kX.png)
+> ![Andstatus search](http://i.imgur.com/qr4oV9I.png)
 
 - I have trouble with the Github Markdown?
 > Here are some useful tools to tackle Githubs code:
@@ -43,7 +43,8 @@ Frequently Asked Questions:
 > general info: https://guides.github.com/features/mastering-markdown/ 
 
 - How do you add images to the manual?
-> Use http://imgur.com/ then add the image url that way (you'll need to add .png for it to work)
+> Use http://imgur.com/ then add the image url that way
+> `http://i.imgur.com/qr4oV9I.png`
 * * *
 
 
