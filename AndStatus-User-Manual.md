@@ -13,13 +13,13 @@ So we need to structure the manual with topics like signing up a new account, wo
 You can start by deciding what part of AndStatus you want to tackle. If its a new topic/issue/menu-item/bug/question; add it to the table of contents and think of tags that fit your entry. Use AndStatus descriptors to "tag", use at least 2 tags. Use 3 stars to separate your entry from the others. Use pictures or whatever to make it as user friendly and clear as possible. 
 
 
-`> example: `
+` example: `
 
-`> * * *`
-`> How do I change the colors in AndStatus`
-`> [settings][colors][appearance][changing colors][look]`
-`> three dots icon > settings > Appearance > Color Theme to change`
-`> * * *`
+` * * *`
+` How do I change the colors in AndStatus`
+` [settings][colors][appearance][changing colors][look]`
+` three dots icon > settings > Appearance > Color Theme to change`
+` * * *`
 
 
 
