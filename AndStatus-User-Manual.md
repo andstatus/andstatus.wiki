@@ -223,8 +223,12 @@ three dots icon > settings > Appearance > Color Theme to change
 
 ### Color Theme
 
-Three dots icon > settings > Appearance > Select a Color Theme: Dark / Light / Device default
+* * *
+  How do I change the colors in AndStatus    
+  three dots icon > settings > Appearance > Color Theme to change     
+  tags: settings,colors,appearance,changing colors,look    
 
+  * * *
 
 
 ***
