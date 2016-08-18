@@ -6,10 +6,10 @@
 
 To edit this page you need to sign up with Github first. Then go to https://github.com/andstatus/andstatus and click star to add the repository to follow (AndStatus) changes each time you sign in to Github. Now you can start filling up this User Manual.
 
-## A. Creating the table of contents Click [here](#toc) to add items to the toc. 
+## A. Creating the [table of contents](#toc). 
 So we need to structure the manual with topics like signing up a new account, working with the interface and we need to cover all the settings and features of AndStatus. If you want to add topics to the manual you can do so by simply adding items to the table of contents. Someone else or you yourself in a later stage will fill up that item.
 
-## B. Fill up those topics Click [here](#topics) to add items.
+## B. Fill up those [topics](#topics).
 You can start by deciding what part of AndStatus you want to tackle. If its a new topic/issue/menu-item/bug/question; add it to the table of contents and think of tags that fit your entry. Use AndStatus descriptors to "tag", use at least 2 tags. Use 3 asterisks(*) to separate your entry from the others. Use pictures or whatever to make it as user friendly and clear as possible. End a line with two or more spaces!
 
 _example:_
