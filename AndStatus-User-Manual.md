@@ -31,8 +31,22 @@ _result:_
   three dots icon > settings > Appearance > Color Theme to change  
   * * *
 
-
+***
 # <a name="toc">Table of contents</a> 
+
+1. Getting started
+2. AndStatus basics
+3. Sending and replying
+4. Attached images: sending and showing
+5. Direct (private) messages
+6. Mentions
+7. Search (local search)
+8. Global search
+9. Settings
+9.1 Accounts
+9.2 Appearance
+
+***
 
 # <a name="topics">Topics</a>
 
@@ -157,3 +171,5 @@ Please note that pump.io system doesn't support Global search yet.
 2\. Another way to search globally for messages by an Author or a Sender of the selected message is to select "Messages by UserName" from a Context menu of this message.
 
 > pulled from AndStatus User Guide v.2, 2015-08-16
+
+***
