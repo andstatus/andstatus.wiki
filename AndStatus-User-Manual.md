@@ -37,14 +37,14 @@ Frequently Asked Questions:
 > ![Andstatus search](http://i.imgur.com/qr4oV9I.png)
 
 - I have trouble with the Github Markdown?
-> Here are some useful tools to tackle Githubs code:
-> from word to html: http://wordtohtml.net/
-> from html to GitHub Flavored Markdown: http://domchristie.github.io/to-markdown/
-> general info: https://guides.github.com/features/mastering-markdown/ 
+> Here are some useful tools to tackle Githubs code:  
+> from word to html: http://wordtohtml.net/  
+> from html to GitHub Flavored Markdown: http://domchristie.github.io/to-markdown/  
+> general info: https://guides.github.com/features/mastering-markdown/   
 
 - How do you add images to the manual?
 > Use http://imgur.com/ then add the image url that way
-> `http://i.imgur.com/qr4oV9I.png`
+> `example url that works looks like this: http://i.imgur.com/qr4oV9I.png`
 * * *
 
 
