@@ -14,8 +14,6 @@ You can start by deciding what part of AndStatus you want to tackle. If its a ne
 
 _example:_
 ```
-   
-
   * * *
   How do I change the colors in AndStatus  
   [settings][colors][appearance][changing colors][look]  
@@ -33,6 +31,7 @@ _result:_
 
 ***
 # <a name="toc">Table of contents</a> 
+>End a line with two or more spaces!
 
 1. Getting started  
 2. AndStatus basics  
