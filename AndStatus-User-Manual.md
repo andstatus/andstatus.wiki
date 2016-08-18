@@ -46,12 +46,16 @@ _result:_
 > Use http://imgur.com/ then add the image url that way  
 > `example url that works looks like this: http://i.imgur.com/qr4oV9I.png`
 
+- How do you make links (anchors) within the page?
+>`Click [here](#anchorexample) and <a name="anchorexample">target of the anchor</a>`
+
 * * *
 
 
 
 # <a name="toc">Table of contents</a> 
 >End a line with two or more spaces!
+>In time all the toc will have anchors
 
 1. Getting started  
 2. AndStatus basics  
