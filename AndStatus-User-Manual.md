@@ -36,7 +36,10 @@ _result:_
 > The search feature of Github is a real powerhouse and using tags, good descriptors, etc. will make this manual useful.
 > ![Andstatus search](http://i.imgur.com/qr4oV9I.png)
 
-- I have trouble with the Github Markdown?
+- I want to help but I'm not bothering with github.
+> Send your contribution to bulletbites@gmail.com. I'll put it on github. 
+
+- I have trouble with the Github Markdown? Any tools?
 > Here are some useful tools to tackle Githubs code:  
 > from word to html: http://wordtohtml.net/  
 > from html to GitHub Flavored Markdown: http://domchristie.github.io/to-markdown/  
