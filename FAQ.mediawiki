@@ -6,4 +6,6 @@
 
 4. If you are a '''Developer''', please start from the [[Developerfaq]].
 
+5. If youbwant to resize an image automatically on attaching it to a composed message, see how to do this [https://github.com/andstatus/andstatus/issues/324 #324].
+
 For the FAQ discussion please go to [https://github.com/andstatus/andstatus/issues/352 Update Wiki with a User FAQ].
