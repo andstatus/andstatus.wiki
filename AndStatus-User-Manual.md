@@ -1,3 +1,6 @@
+# SORRY: CANCELLED. will be removed soon.
+
+ 
 > This is a work in progress project to make a AndStatus manual: our community can add to it.
 
 # AndStatus User Manual Project
