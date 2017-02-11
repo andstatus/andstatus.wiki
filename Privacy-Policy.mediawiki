@@ -1,9 +1,9 @@
 == Usage of Android GET_ACCOUNTS permission ==
 AndStatus application requires Android GET_ACCOUNTS permission to access and manage "AndStatus accounts" only.
-I.e. it accesses only accounts that are created using this application only.
+I.e. it accesses only accounts that are created using this application.
 
-Starting from Android 6.0 GET_ACCOUNTS permission even is not needed for this,
-but as long as AndStatus supports Android 5.1 and older devices, we need to include this permission
+Starting from Android 6.0 GET_ACCOUNTS permission is not even needed for this,
+but as long as AndStatus supports Android 5.1 and older devices, we must include this permission
 in the list of required permissions.
 
 == Handling Sensitive Information ==
@@ -11,4 +11,5 @@ in the list of required permissions.
 1. AndStatus application doesn't transmit anywhere any Sensitive Information from Your Device.
 
 2. User credentials (including passwords and access tokens) are stored securely using Android build-in AccountManager
-as Android official guidelines advice, see e.g. [https://developer.android.com/training/articles/security-tips.html Security Tips]
+as Android official guidelines advise, see e.g.
+[https://developer.android.com/training/articles/security-tips.html Security Tips].
