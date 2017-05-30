@@ -10,6 +10,6 @@ in the list of required permissions.
 
 1. AndStatus application doesn't transmit anywhere any Sensitive Information from Your Device.
 
-2. User credentials (including passwords and access tokens) are stored securely using Android build-in AccountManager
+2. User credentials (including passwords and access tokens) are stored securely using Android built-in AccountManager
 as Android official guidelines advise, see e.g.
 [https://developer.android.com/training/articles/security-tips.html Security Tips].
