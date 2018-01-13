@@ -3,7 +3,7 @@
 
 The below instruction will allow you to test not released yet features and learn how AndStatus works. 
 
-Note: As of January 2018, AIDE doesn't support Java 8 syntax that is used since AndStatus v.36. So the last version that currently can be build using AIDE, is AndStatus v.35.06, see https://github.com/andstatus/andstatus/releases/tag/35.06-release.
+'''Note''': As of January 2018, AIDE doesn't support Java 8 syntax that is used since AndStatus v.36. So the last version that currently can be built using AIDE, is AndStatus v.35.06, see https://github.com/andstatus/andstatus/releases/tag/35.06-release.
 
 == Tip before you started ==
 Building an Android application yourself supposes signing the newly built application package ( .apk file) with your own "keys". If you already have AndStatus installed on your device, it is signed with some other keys, so Android system will not allow you upgrading that old version with this new package. In order to preserve your AndStatus accounts and cached data please follow this procedure:
