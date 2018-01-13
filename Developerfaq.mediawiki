@@ -1,7 +1,6 @@
 Instructions for AndStatus project developers
-( TODO: Where to establish a forum for the Developers community? )
 ==Contribute to the AndStatus Project==
-Dis you think about coding your own features for AndStatus and wanted to know how to start?
+Did you think about coding your own features for AndStatus and wanted to know how to start?
 
 With a few easy steps you can start developing AndStatus features:
 
@@ -10,13 +9,13 @@ With a few easy steps you can start developing AndStatus features:
 * Install [http://www.oracle.com/technetwork/java/javase/downloads/index.html Java SE JDK v.1.8]
 * Install [https://git-scm.com/ GIT] to be able to checkout the Source code from AndStatus repository 
 * Install [http://developer.android.com/sdk/index.html Android Studio bundle]
-* Check out the source [https://github.com/andstatus/andstatus Check out the source] or clone AndStatus _GIT_ repository ...
+* [https://github.com/andstatus/andstatus Check out the source] or clone AndStatus _GIT_ repository ...
 * Integrate Project issues published at [https://github.com/andstatus/andstatus/issues Issues] with Android Studio . 
-* [http://docs.sonarqube.org/display/SONAR/Installing+SonarQube+in+Eclipse Use SonarQube for static code analysis].
+* [https://www.sonarsource.com/products/codeanalyzers/sonarjava.html Use SonarQube for static code analysis].
 ==== Develop and test not yet released features on Your Android device! ====
 * The easy way: [[Building-AndStatus-from-Source-code-on-your-Android-device-using-AIDE-application|Build AndStatus using AIDE application]].
 
-===2. (Optionally) Configure your copy of the AntStatus project for OAuth===
+===2. (Optionally) Configure your copy of the AntStatus project for OAuth in Twitter===
 ====2.1. Register your "AndStatus-yoursuffix" application====
 Please see the screenshot below for the  settings of your application:
 
@@ -26,6 +25,6 @@ Please see the screenshot below for the  settings of your application:
 See "[https://github.com/andstatus/andstatus/blob/master/app/src/main/java/org/andstatus/app/net/http/OAuthClientKeys.java]" file for more information.
 
 ==Testing and Debugging==
-# Set the logging level of the whole application to VERBOSE using the "Minimum logging level" option in the "Preferences".
+# Set the logging level of the whole application to VERBOSE using the "Minimum logging level" option in the "Preferences". [https://github.com/andstatus/andstatus/issues/225 More on logging is here].
 # Use and enhance a suite of automated tests to help you debug your code and understand how the System works. The tests in this suite not only do Unit testing of components, but they also create AndStatus accounts locally, add messages to the database, open activities and press buttons on them. And of course, they check results. As a result, the Test suite is almost Integration test of all local components. Only connection to remote servers is not tested automatically. Test suite has its own Android project, located under [https://github.com/andstatus/andstatus/tree/master/tests "tests" directory].
-# Check and fix your code using modern tools of static code analysis. AndStatus has [https://github.com/andstatus/andstatus/blob/master/sonar-project.properties a configuration file] for launching [http://www.sonarqube.org/ SonarQube]
+# Check and fix your code using modern tools of static code analysis. AndStatus has [https://github.com/andstatus/andstatus/blob/master/app/build.gradle a configuration section] for launching [https://sonarcloud.io/dashboard?id=andstatus SonarQube]
