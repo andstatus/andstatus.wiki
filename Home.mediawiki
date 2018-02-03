@@ -1,12 +1,10 @@
-AndStatus is an Open Source low traffic social networking client with tree-like threaded conversations.
-It supports different Social networks, including
-[http://gnu.io/social GNU social] ([http://status.net/ StatusNet], e.g. [https://quitter.se/ Quitter.se],
-[https://loadaverage.org/ LoadAverage], etc.),
-[https://twitter.com Twitter], [https://github.com/tootsuite/documentation Mastodon] and [http://pump.io Pump.io].
+AndStatus is an Open Source multiple accounts client for multiple Social networks, including
+[http://gnu.io/social GNU social], [https://github.com/tootsuite/documentation Mastodon],
+[https://twitter.com Twitter] and [http://pump.io Pump.io].
 AndStatus can combine your feeds from all networks into one Timeline,
 and it allows you to read and post even when you are offline.
 
-For Android OS version 7.0 or more. Free/Libre and Open Source License.
+For Android v.7.0+ devices. Free/Libre and Open Source License.
 
 Differentiating features of AndStatus:
 # Many accounts in different Social networks. You may have several accounts in each, write/reply as any "You" and share between accounts and systems.
